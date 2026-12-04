@@ -1,6 +1,18 @@
 /** Publish dates from the git commits that added each article (YYYY-MM-DD). */
 const blogPosts = [
   {
+    path: '/blog/websites-and-ai-for-kingston-event-planners-caterers',
+    datePublished: '2026-12-04',
+    cardTitle:
+      'Websites and AI for Kingston Event Planners and Caterers: More Bookings, Fewer Missed Enquiries',
+    cardExcerpt:
+      'Weddings, Christmas parties, corporate functions and nine-nights all start with an enquiry. Here is how a website, a WhatsApp AI chatbot and simple automations help Kingston event planners and caterers reply fast and book more events.',
+    image: '/websites-and-ai-for-kingston-event-planners-caterers.webp',
+    imageAlt:
+      'Kingston event planner holding a phone with a WhatsApp enquiry beside a tablet showing her event website, with a Jamaican catering buffet and a garden venue lit for an evening event.',
+    ctaLabel: 'Read the event planners guide',
+  },
+  {
     path: '/blog/websites-and-ai-for-kingston-medical-dental-clinics',
     datePublished: '2026-10-20',
     cardTitle:
