@@ -1,6 +1,18 @@
 /** Publish dates from the git commits that added each article (YYYY-MM-DD). */
 const blogPosts = [
   {
+    path: '/blog/ecommerce-website-jamaica',
+    datePublished: '2026-12-19',
+    cardTitle:
+      'E-commerce Website in Jamaica: Sell Online, Take Orders and Get Paid',
+    cardExcerpt:
+      'Thinking about an e-commerce website in Jamaica? Learn what a good online store needs, from product pages and payments to delivery and WhatsApp orders, and how RosuePro builds one for your Kingston business.',
+    image: '/ecommerce-website-jamaica.webp',
+    imageAlt:
+      'Kingston boutique owner packing a customer order into a paper bag beside a laptop showing an online store with an order received notification and a phone with a WhatsApp order',
+    ctaLabel: 'Read e-commerce guide',
+  },
+  {
     path: '/blog/websites-and-ai-for-kingston-real-estate-agents',
     datePublished: '2026-10-26',
     cardTitle:
