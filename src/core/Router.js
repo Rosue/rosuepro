@@ -22,6 +22,7 @@ import WebsiteRepairJamaica from '../pages/blog/WebsiteRepairJamaica';
 import WebsitesAndAiForKingstonMedicalDentalClinics from '../pages/blog/WebsitesAndAiForKingstonMedicalDentalClinics';
 import WebsitesAndAiForKingstonRealEstateAgents from '../pages/blog/WebsitesAndAiForKingstonRealEstateAgents';
 import EcommerceWebsiteJamaica from '../pages/blog/EcommerceWebsiteJamaica';
+import LandingPageKingston from '../pages/blog/LandingPageKingston';
 import Tutoring from '../pages/Tutoring';
 import Contact from '../pages/Contact';
 
@@ -47,6 +48,7 @@ export default function Router() {
         <Route path='/blog/websites-and-ai-for-kingston-real-estate-agents' element={<WebsitesAndAiForKingstonRealEstateAgents />} />
         <Route path='/blog/websites-and-ai-for-kingston-medical-dental-clinics' element={<WebsitesAndAiForKingstonMedicalDentalClinics />} />
         <Route path='/blog/ecommerce-website-jamaica' element={<EcommerceWebsiteJamaica />} />
+        <Route path='/blog/landing-page-kingston' element={<LandingPageKingston />} />
         <Route path="/about" element={<About />} />
         <Route path="/about-us" element={<About />} />
         <Route path="/contact" element={<Contact />} />
