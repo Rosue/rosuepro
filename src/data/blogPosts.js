@@ -13,6 +13,18 @@ const blogPosts = [
     ctaLabel: 'Read e-commerce guide',
   },
   {
+    path: '/blog/website-maintenance-kingston',
+    datePublished: '2026-12-01',
+    cardTitle:
+      'Website Maintenance in Kingston: Keep Your Business Website Fast, Safe and Up to Date',
+    cardExcerpt:
+      'Website maintenance in Kingston from RosuePro: updates, backups, security and speed checks, and quick content changes, so your site keeps bringing in customers. Get a quote.',
+    image: '/website-maintenance-kingston.webp',
+    imageAlt:
+      'Kingston business owner at her desk with a laptop showing a website health dashboard with green checks and a security shield, a WhatsApp chat on her phone, and the Blue Mountains through the window',
+    ctaLabel: 'Read the maintenance guide',
+  },
+  {
     path: '/blog/websites-and-ai-for-kingston-medical-dental-clinics',
     datePublished: '2026-10-20',
     cardTitle:
