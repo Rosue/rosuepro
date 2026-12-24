@@ -144,6 +144,8 @@ export default function HeroVideo({ children }) {
               src={FORMATS[WIDE_FORMAT].poster.full}
               srcSet={`${FORMATS[WIDE_FORMAT].poster.small} 960w, ${FORMATS[WIDE_FORMAT].poster.full} ${FORMATS[WIDE_FORMAT].poster.fullWidth}w`}
               sizes="(min-width: 1200px) 58vw, 100vw"
+              width={FORMATS[WIDE_FORMAT].poster.fullWidth}
+              height={Math.round(FORMATS[WIDE_FORMAT].poster.fullWidth * (9 / 16))}
               alt=""
               fetchpriority="high"
               aria-hidden="true"
