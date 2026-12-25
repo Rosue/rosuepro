@@ -12,6 +12,7 @@ import {
 } from './paymentProcessorClient';
 
 const PAYMENT_ID_REGEX = /^pay_[a-zA-Z0-9_-]{6,64}$/;
+const PREVIEW_ORIGIN_REGEX = /^https:\/\/rosuepro-38811--[a-z0-9-]+\.web\.app$/;
 
 const createDirectPaymentSchema = z.object({
   amount: z.coerce
@@ -96,7 +97,9 @@ export function createApp(): express.Express {
     cors({
       origin: (origin, callback) => {
         if (!origin) return callback(null, true);
-        if (config.allowedOrigins.includes(origin)) return callback(null, true);
+        if (config.allowedOrigins.includes(origin) || PREVIEW_ORIGIN_REGEX.test(origin)) {
+          return callback(null, true);
+        }
         return callback(new ProcessorApiError(403, 'cors_denied', 'Origin not allowed.'));
       },
       methods: ['GET', 'POST', 'OPTIONS'],
