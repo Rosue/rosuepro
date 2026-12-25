@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "description": "Cloud Functions v2 backend for RosuePro direct client payments",
-  "main": "lib/index.js",
+  "main": "lib/src/index.js",
   "engines": {
     "node": "24"
   },
