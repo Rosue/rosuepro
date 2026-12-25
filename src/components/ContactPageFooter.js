@@ -13,6 +13,7 @@ export default function ContactPageFooter() {
             <Link to="/blog">Blog</Link>
             <Link to="/tutoring">Tutoring</Link>
             <Link to="/about">About</Link>
+            <Link to="/pay">Pay</Link>
           </nav>
         </div>
         <small>Registered business address: Discovery Bay, St. Ann, Jamaica · © RosuePro</small>

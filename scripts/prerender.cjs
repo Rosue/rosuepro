@@ -39,7 +39,7 @@ function prerenderRoute(route, metadataRoute = route) {
   console.log('Prerendered ' + route);
 }
 
-for (const route of [...allPublicRoutes(), '/404']) {
+for (const route of [...allPublicRoutes(), '/pay', '/404']) {
   prerenderRoute(route);
 }
 for (const { route, metadataRoute } of LEGACY_ALIAS_ROUTES) {
