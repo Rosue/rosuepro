@@ -203,21 +203,29 @@ export function createApp(): express.Express {
         metadata,
       });
 
-      await savePaymentRecord({
-        paymentId: payment.id,
-        orderId: payment.orderId,
-        amount: payment.amount,
-        currency: payment.currency,
-        status: payment.status,
-        environment: payment.environment,
-        invoiceRef: data.invoiceRef?.trim() || undefined,
-        description: data.description?.trim() || undefined,
-        customerName: data.customerName,
-        customerEmail: data.customerEmail,
-        customerPhone: data.customerPhone?.trim() || undefined,
-        checkoutUrl: payment.checkoutUrl,
-        providerTransactionId: payment.providerTransactionId,
-      });
+      try {
+        await savePaymentRecord({
+          paymentId: payment.id,
+          orderId: payment.orderId,
+          amount: payment.amount,
+          currency: payment.currency,
+          status: payment.status,
+          environment: payment.environment,
+          invoiceRef: data.invoiceRef?.trim() || undefined,
+          description: data.description?.trim() || undefined,
+          customerName: data.customerName,
+          customerEmail: data.customerEmail,
+          customerPhone: data.customerPhone?.trim() || undefined,
+          checkoutUrl: payment.checkoutUrl,
+          providerTransactionId: payment.providerTransactionId,
+        });
+      } catch (storeErr) {
+        console.error(
+          '[ROSUEPRO_PAY_STORE_ERROR]',
+          payment.id,
+          storeErr instanceof Error ? storeErr.message : 'unknown_error'
+        );
+      }
 
       res.status(201).json({
         paymentId: payment.id,
@@ -245,15 +253,24 @@ export function createApp(): express.Express {
       }
 
       const payment = await fetchProcessorPaymentStatus(paymentId);
-      const stored = await syncPaymentStatus({
-        paymentId: payment.id,
-        orderId: payment.orderId,
-        amount: payment.amount,
-        currency: payment.currency,
-        status: payment.status,
-        environment: payment.environment,
-        providerTransactionId: payment.providerTransactionId,
-      });
+      let stored = null;
+      try {
+        stored = await syncPaymentStatus({
+          paymentId: payment.id,
+          orderId: payment.orderId,
+          amount: payment.amount,
+          currency: payment.currency,
+          status: payment.status,
+          environment: payment.environment,
+          providerTransactionId: payment.providerTransactionId,
+        });
+      } catch (syncErr) {
+        console.error(
+          '[ROSUEPRO_PAY_SYNC_ERROR]',
+          payment.id,
+          syncErr instanceof Error ? syncErr.message : 'unknown_error'
+        );
+      }
 
       res.status(200).json({
         paymentId: payment.id,
