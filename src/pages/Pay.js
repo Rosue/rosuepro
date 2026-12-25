@@ -332,6 +332,18 @@ export default function Pay() {
                       <span>Order / Reference</span>
                       <strong>{paymentStatus.orderId}</strong>
                     </li>
+                    {paymentStatus.invoiceRef && (
+                      <li>
+                        <span>Invoice</span>
+                        <strong>{paymentStatus.invoiceRef}</strong>
+                      </li>
+                    )}
+                    {paymentStatus.description && (
+                      <li>
+                        <span>For</span>
+                        <strong>{paymentStatus.description}</strong>
+                      </li>
+                    )}
                     {paymentStatus.providerTransactionId && (
                       <li>
                         <span>WiPay Transaction ID</span>

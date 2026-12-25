@@ -10,6 +10,10 @@ import {
   fetchProcessorPaymentStatus,
   ProcessorApiError,
 } from './paymentProcessorClient';
+import {
+  savePaymentRecord,
+  syncPaymentStatus,
+} from './paymentStore';
 
 const PAYMENT_ID_REGEX = /^pay_[a-zA-Z0-9_-]{6,64}$/;
 const PREVIEW_ORIGIN_REGEX = /^https:\/\/rosuepro-38811--[a-z0-9-]+\.web\.app$/;
@@ -199,6 +203,22 @@ export function createApp(): express.Express {
         metadata,
       });
 
+      await savePaymentRecord({
+        paymentId: payment.id,
+        orderId: payment.orderId,
+        amount: payment.amount,
+        currency: payment.currency,
+        status: payment.status,
+        environment: payment.environment,
+        invoiceRef: data.invoiceRef?.trim() || undefined,
+        description: data.description?.trim() || undefined,
+        customerName: data.customerName,
+        customerEmail: data.customerEmail,
+        customerPhone: data.customerPhone?.trim() || undefined,
+        checkoutUrl: payment.checkoutUrl,
+        providerTransactionId: payment.providerTransactionId,
+      });
+
       res.status(201).json({
         paymentId: payment.id,
         orderId: payment.orderId,
@@ -225,6 +245,15 @@ export function createApp(): express.Express {
       }
 
       const payment = await fetchProcessorPaymentStatus(paymentId);
+      const stored = await syncPaymentStatus({
+        paymentId: payment.id,
+        orderId: payment.orderId,
+        amount: payment.amount,
+        currency: payment.currency,
+        status: payment.status,
+        environment: payment.environment,
+        providerTransactionId: payment.providerTransactionId,
+      });
 
       res.status(200).json({
         paymentId: payment.id,
@@ -234,6 +263,8 @@ export function createApp(): express.Express {
         status: payment.status,
         environment: payment.environment,
         providerTransactionId: payment.providerTransactionId,
+        ...(stored?.invoiceRef ? { invoiceRef: stored.invoiceRef } : {}),
+        ...(stored?.description ? { description: stored.description } : {}),
       });
     } catch (err) {
       next(err);
