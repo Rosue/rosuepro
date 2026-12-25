@@ -25,6 +25,7 @@ import EcommerceWebsiteJamaica from '../pages/blog/EcommerceWebsiteJamaica';
 import LandingPageKingston from '../pages/blog/LandingPageKingston';
 import Tutoring from '../pages/Tutoring';
 import Contact from '../pages/Contact';
+import Pay from '../pages/Pay';
 
 export default function Router() {
     const location = useLocation();
@@ -52,6 +53,7 @@ export default function Router() {
         <Route path="/about" element={<About />} />
         <Route path="/about-us" element={<About />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="/pay" element={<Pay />} />
         <Route path="/tutoring" element={<Tutoring />} />
         <Route path="*" element={<NotFound />} />
     </Routes>
