@@ -18,7 +18,7 @@ body{
 }
 
 .main-content {
-    margin-top: 0;
+    margin-top: 2.5rem;
   }
 
 .service-offerings {
@@ -635,6 +635,7 @@ main .card-img-top { height: auto; }
 .blog-article-share-compact {
   flex-wrap: wrap;
   justify-content: center;
+  margin-left: 0;
 }
 
 .blog-article-share-footer {
