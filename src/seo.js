@@ -50,6 +50,15 @@ function pageFor(pathname) {
       noindex: true,
     };
   }
+  if (path === '/pay') {
+    return {
+      path: '/pay',
+      title: 'Pay RosuePro Online | Secure Direct Payment',
+      description: 'Pay a RosuePro invoice, deposit, or tutoring session securely online via WiPay.',
+      label: 'Pay RosuePro',
+      noindex: true,
+    };
+  }
   const projectMatch = path.match(/^\/portfolio\/([^/]+)$/);
   if (projectMatch) {
     const project = getProjectBySlug(projectMatch[1]);
