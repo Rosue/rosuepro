@@ -24,6 +24,7 @@ import WebsitesAndAiForKingstonRealEstateAgents from '../pages/blog/WebsitesAndA
 import EcommerceWebsiteJamaica from '../pages/blog/EcommerceWebsiteJamaica';
 import LandingPageKingston from '../pages/blog/LandingPageKingston';
 import OnlineBookingSystemKingston from '../pages/blog/OnlineBookingSystemKingston';
+import WebsitesAndAiForKingstonGymsFitnessTrainers from '../pages/blog/WebsitesAndAiForKingstonGymsFitnessTrainers';
 import Tutoring from '../pages/Tutoring';
 import Contact from '../pages/Contact';
 import Pay from '../pages/Pay';
@@ -52,6 +53,7 @@ export default function Router() {
         <Route path='/blog/ecommerce-website-jamaica' element={<EcommerceWebsiteJamaica />} />
         <Route path='/blog/landing-page-kingston' element={<LandingPageKingston />} />
         <Route path='/blog/online-booking-system-kingston' element={<OnlineBookingSystemKingston />} />
+        <Route path='/blog/websites-and-ai-for-kingston-gyms-fitness-trainers' element={<WebsitesAndAiForKingstonGymsFitnessTrainers />} />
         <Route path="/about" element={<About />} />
         <Route path="/about-us" element={<About />} />
         <Route path="/contact" element={<Contact />} />
