@@ -24,6 +24,30 @@ const blogPosts = [
     ctaLabel: 'Read online booking guide',
   },
   {
+    path: '/blog/websites-and-ai-for-kingston-real-estate-agents',
+    datePublished: '2026-10-26',
+    cardTitle:
+      'Websites and AI for Kingston Real Estate Agents: More Qualified Leads, Fewer Missed Enquiries',
+    cardExcerpt:
+      'How Kingston realtors and property managers can use a listings website, an AI chatbot and WhatsApp automations to capture more serious buyers and tenants.',
+    image: '/websites-and-ai-for-kingston-real-estate-agents.webp',
+    imageAlt:
+      'A smiling Kingston real estate agent outside a modern townhouse holding a phone that shows property listings and a WhatsApp button, with the Blue Mountains behind.',
+    ctaLabel: 'Read the real estate guide',
+  },
+  {
+    path: '/blog/landing-page-kingston',
+    datePublished: '2026-10-23',
+    cardTitle:
+      'Landing Page Design in Kingston: Turn Clicks into WhatsApp Enquiries',
+    cardExcerpt:
+      'Need a landing page in Kingston? Learn what a high-converting landing page needs, how it links to WhatsApp and ads, and get a quote from RosuePro.',
+    image: '/landing-page-kingston.webp',
+    imageAlt:
+      'A Kingston shop owner holding a phone showing a landing page with a WhatsApp button, next to a laptop displaying the same page, with the Blue Mountains behind.',
+    ctaLabel: 'Read the landing page guide',
+  },
+  {
     path: '/blog/websites-and-ai-for-kingston-medical-dental-clinics',
     datePublished: '2026-10-20',
     cardTitle:
