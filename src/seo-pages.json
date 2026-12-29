@@ -100,6 +100,22 @@
     "imageAlt": "Laptop showing a broken business website on one side and the repaired, mobile-friendly version on the other, beside a phone and repair tools in a Jamaican home office",
     "type": "article"
   },
+  "/blog/websites-and-ai-for-kingston-real-estate-agents": {
+    "title": "Websites & AI for Kingston Real Estate Agents | RosuePro",
+    "description": "Kingston realtors and property managers: get a listings website, an AI chatbot that answers enquiries 24/7, and WhatsApp automations. Contact RosuePro for a quote.",
+    "label": "Kingston real estate agents",
+    "image": "/websites-and-ai-for-kingston-real-estate-agents.webp",
+    "imageAlt": "A smiling Kingston real estate agent outside a modern townhouse holding a phone that shows property listings and a WhatsApp button, with the Blue Mountains behind.",
+    "type": "article"
+  },
+  "/blog/websites-and-ai-for-kingston-gyms-fitness-trainers": {
+    "title": "Websites & AI for Kingston Gyms and Personal Trainers | RosuePro",
+    "description": "Kingston gyms, fitness studios and personal trainers: get a website with class bookings, an AI chatbot that answers enquiries 24/7 and WhatsApp automations. Contact RosuePro for a quote.",
+    "label": "Kingston gyms & personal trainers",
+    "image": "/websites-and-ai-for-kingston-gyms-fitness-trainers.webp",
+    "imageAlt": "A smiling Kingston personal trainer in a green and gold shirt holds up a phone showing a class booking calendar and a chat bubble, while a group fitness class trains with kettlebells in a bright gym with palm trees and the Blue Mountains behind.",
+    "type": "article"
+  },
   "/blog/website-maintenance-kingston": {
     "title": "Website Maintenance in Kingston | Updates, Security & Support | RosuePro",
     "description": "Website maintenance in Kingston from RosuePro: updates, backups, security checks, speed fixes and content changes, handled for you over WhatsApp. Get a quote.",
@@ -122,6 +138,22 @@
     "label": "E-commerce website Jamaica",
     "image": "/ecommerce-website-jamaica.webp",
     "imageAlt": "Kingston boutique owner packing a customer order into a paper bag beside a laptop showing an online store with an order received notification and a phone with a WhatsApp order",
+    "type": "article"
+  },
+  "/blog/landing-page-kingston": {
+    "title": "Landing Page Design Kingston | Turn Clicks into Enquiries | RosuePro",
+    "description": "Need a landing page in Kingston? Learn what a high-converting landing page needs, how it links to WhatsApp and ads, and get a quote from RosuePro.",
+    "label": "Landing page design Kingston",
+    "image": "/landing-page-kingston.webp",
+    "imageAlt": "A Kingston shop owner holding a phone showing a landing page with a WhatsApp button, next to a laptop displaying the same page, with the Blue Mountains behind.",
+    "type": "article"
+  },
+  "/blog/online-booking-system-kingston": {
+    "title": "Online Booking System Kingston | 24/7 Bookings & Reminders | RosuePro",
+    "description": "Want an online booking system in Kingston? See how 24/7 bookings, WhatsApp reminders and AI chatbots cut no-shows and missed calls. Get a quote from RosuePro.",
+    "label": "Online booking system Kingston",
+    "image": "/online-booking-system-kingston.webp",
+    "imageAlt": "A laptop showing an online booking calendar with free time slots and a phone showing a WhatsApp booking confirmation, on a desk with a clock, a palm tree and the Blue Mountains behind.",
     "type": "article"
   },
   "/about": {
