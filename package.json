@@ -43,14 +43,31 @@
     ]
   },
   "devDependencies": {
-    "@babel/core": "7.26.0",
+    "@babel/core": "^7.29.21",
     "@babel/preset-env": "7.26.0",
     "@babel/preset-react": "7.25.9",
-    "critters": "^0.0.24",
+    "beasties": "^0.5.7",
     "jsdom": "16.7.0",
     "playwright": "^1.49.1",
     "qrcode": "^1.5.4",
-    "react-router-dom": "^6.27.0",
-    "sharp": "^0.34.5"
+    "react-router-dom": "^6.30.6",
+    "sharp": "^0.35.6"
+  },
+  "overrides": {
+    "websocket-driver": "^0.8.3",
+    "@grpc/grpc-js": "^1.13.6",
+    "domutils": "^4.1.2",
+    "nth-check": "^2.1.1",
+    "postcss": "^8.5.35",
+    "serialize-javascript": "^7.1.7",
+    "svgo": "^2.8.4",
+    "underscore": "^1.13.9",
+    "css-what": "^8.1.0",
+    "uuid": "^11.1.1",
+    "@tootallnate/once": "^2.0.1",
+    "sucrase": {
+      "glob": "^15.0.20",
+      "minimatch": "^11.0.31"
+    }
   }
 }
