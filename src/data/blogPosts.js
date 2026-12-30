@@ -1,6 +1,18 @@
 /** Publish dates from the git commits that added each article (YYYY-MM-DD). */
 const blogPosts = [
   {
+    path: '/blog/websites-and-ai-for-jamaican-tour-operators-drivers',
+    datePublished: '2026-12-30',
+    cardTitle:
+      'Websites and AI for Jamaican Tour Operators, Private Drivers and Car Rentals: More Direct Bookings, Fewer Missed Enquiries',
+    cardExcerpt:
+      'Airport transfers, island excursions and car-rental requests come in while you are on the road. Here is how a website, a WhatsApp AI chatbot and simple automations help Jamaican tour operators and drivers win more direct bookings.',
+    image: '/websites-and-ai-for-jamaican-tour-operators-drivers.webp',
+    imageAlt:
+      'Smiling Jamaican tour operator and private driver beside a white passenger van along the coast, holding a phone with a WhatsApp booking enquiry next to a tablet showing a Jamaica tours and excursions website.',
+    ctaLabel: 'Read the tour operators guide',
+  },
+  {
     path: '/blog/ecommerce-website-jamaica',
     datePublished: '2026-12-19',
     cardTitle:
