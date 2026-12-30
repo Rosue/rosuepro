@@ -28,6 +28,8 @@ import WebsitesAndAiForKingstonGymsFitnessTrainers from '../pages/blog/WebsitesA
 import WebsiteMaintenanceKingston from '../pages/blog/WebsiteMaintenanceKingston';
 import WebsitesAndAiForKingstonEventPlannersCaterers from '../pages/blog/WebsitesAndAiForKingstonEventPlannersCaterers';
 import WebsitesAndAiForJamaicanTourOperatorsDrivers from '../pages/blog/WebsitesAndAiForJamaicanTourOperatorsDrivers';
+import WebsitesAndAiForJamaicanHardwareStores from '../pages/blog/WebsitesAndAiForJamaicanHardwareStores';
+import WebsitesAndAiForJamaicanGuesthousesVillas from '../pages/blog/WebsitesAndAiForJamaicanGuesthousesVillas';
 import Tutoring from '../pages/Tutoring';
 import Contact from '../pages/Contact';
 import Pay from '../pages/Pay';
@@ -60,6 +62,8 @@ export default function Router() {
         <Route path='/blog/website-maintenance-kingston' element={<WebsiteMaintenanceKingston />} />
         <Route path='/blog/websites-and-ai-for-kingston-event-planners-caterers' element={<WebsitesAndAiForKingstonEventPlannersCaterers />} />
         <Route path='/blog/websites-and-ai-for-jamaican-tour-operators-drivers' element={<WebsitesAndAiForJamaicanTourOperatorsDrivers />} />
+        <Route path='/blog/websites-and-ai-for-jamaican-hardware-stores' element={<WebsitesAndAiForJamaicanHardwareStores />} />
+        <Route path='/blog/websites-and-ai-for-jamaican-guesthouses-villas' element={<WebsitesAndAiForJamaicanGuesthousesVillas />} />
         <Route path="/about" element={<About />} />
         <Route path="/about-us" element={<About />} />
         <Route path="/contact" element={<Contact />} />
