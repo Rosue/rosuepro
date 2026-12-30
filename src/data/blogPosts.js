@@ -1,6 +1,42 @@
 /** Publish dates from the git commits that added each article (YYYY-MM-DD). */
 const blogPosts = [
   {
+    path: '/blog/websites-and-ai-for-jamaican-guesthouses-villas',
+    datePublished: '2026-12-30',
+    cardTitle:
+      'Websites and AI for Jamaican Guesthouses, Villas and Airbnb Hosts: More Direct Bookings, Fewer Platform Fees',
+    cardExcerpt:
+      'Keep more of every stay and stop answering the same guest questions at midnight. Here is how a direct booking website, a WhatsApp AI chatbot and simple automations help Jamaican villas, guesthouses and Airbnb hosts.',
+    image: '/websites-and-ai-for-jamaican-guesthouses-villas.webp',
+    imageAlt:
+      'Smiling Jamaican villa host on a sunny veranda overlooking a pool and the Caribbean sea, holding a phone with a WhatsApp guest message next to a tablet displaying a villa booking website.',
+    ctaLabel: 'Read the villas & guesthouses guide',
+  },
+  {
+    path: '/blog/websites-and-ai-for-jamaican-hardware-stores',
+    datePublished: '2026-12-30',
+    cardTitle:
+      'Websites and AI for Jamaican Hardware Stores and Building Supply Shops: More Orders, Fewer Missed Calls',
+    cardExcerpt:
+      'Contractors and homeowners call all day asking what is in stock. Here is how a website or online catalog, a WhatsApp AI chatbot and simple automations help Jamaican hardware stores quote faster and win more repeat orders.',
+    image: '/websites-and-ai-for-jamaican-hardware-stores.webp',
+    imageAlt:
+      'Smiling Jamaican hardware store owner at the counter holding a phone with a WhatsApp enquiry next to a tablet showing an online hardware catalog, with tools, paint cans and lumber behind him.',
+    ctaLabel: 'Read the hardware store guide',
+  },
+  {
+    path: '/blog/websites-and-ai-for-jamaican-tour-operators-drivers',
+    datePublished: '2026-12-30',
+    cardTitle:
+      'Websites and AI for Jamaican Tour Operators, Private Drivers and Car Rentals: More Direct Bookings, Fewer Missed Enquiries',
+    cardExcerpt:
+      'Airport transfers, island excursions and car-rental requests come in while you are on the road. Here is how a website, a WhatsApp AI chatbot and simple automations help Jamaican tour operators and drivers win more direct bookings.',
+    image: '/websites-and-ai-for-jamaican-tour-operators-drivers.webp',
+    imageAlt:
+      'Smiling Jamaican tour operator and private driver beside a white passenger van along the coast, holding a phone with a WhatsApp booking enquiry next to a tablet showing a Jamaica tours and excursions website.',
+    ctaLabel: 'Read the tour operators guide',
+  },
+  {
     path: '/blog/ecommerce-website-jamaica',
     datePublished: '2026-12-19',
     cardTitle:
