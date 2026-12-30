@@ -1,6 +1,18 @@
 /** Publish dates from the git commits that added each article (YYYY-MM-DD). */
 const blogPosts = [
   {
+    path: '/blog/fix-your-systems-before-ai-kingston',
+    datePublished: '2026-12-30',
+    cardTitle:
+      "JBDC Told Kingston Businesses to Fix Their Systems Before Automating: Here's Where to Start",
+    cardExcerpt:
+      'At JBDC’s Grow Your Business Conference 2026, AI specialists reminded local MSMEs that software cannot fix a messy process. Here is how Kingston businesses can organize enquiries, WhatsApp replies and follow-ups before automating — with clear human handoffs.',
+    image: '/fix-your-systems-before-ai-kingston.webp',
+    imageAlt:
+      'Smiling Jamaican small business owner at a sunlit Kingston office desk with the Blue Mountains outside the window, sketching a workflow diagram beside a laptop showing a clean website and spreadsheet dashboard and a smartphone with a WhatsApp business chat.',
+    ctaLabel: 'Read the Kingston AI & systems guide',
+  },
+  {
     path: '/blog/websites-and-ai-for-jamaican-courier-barrel-shipping',
     datePublished: '2026-12-30',
     cardTitle:

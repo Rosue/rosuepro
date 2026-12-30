@@ -33,6 +33,7 @@ import WebsitesAndAiForJamaicanGuesthousesVillas from '../pages/blog/WebsitesAnd
 import WebsitesAndAiForJamaicanCourierBarrelShipping from '../pages/blog/WebsitesAndAiForJamaicanCourierBarrelShipping';
 import WebsitesAndAiForJamaicanContractorsTradesmen from '../pages/blog/WebsitesAndAiForJamaicanContractorsTradesmen';
 import WebsitesAndAiForJamaicanCarWashesAutoDetailing from '../pages/blog/WebsitesAndAiForJamaicanCarWashesAutoDetailing';
+import FixYourSystemsBeforeAiKingston from '../pages/blog/FixYourSystemsBeforeAiKingston';
 import Tutoring from '../pages/Tutoring';
 import Contact from '../pages/Contact';
 import Pay from '../pages/Pay';
@@ -70,6 +71,7 @@ export default function Router() {
         <Route path='/blog/websites-and-ai-for-jamaican-courier-barrel-shipping' element={<WebsitesAndAiForJamaicanCourierBarrelShipping />} />
         <Route path='/blog/websites-and-ai-for-jamaican-contractors-tradesmen' element={<WebsitesAndAiForJamaicanContractorsTradesmen />} />
         <Route path='/blog/websites-and-ai-for-jamaican-car-washes-auto-detailing' element={<WebsitesAndAiForJamaicanCarWashesAutoDetailing />} />
+        <Route path='/blog/fix-your-systems-before-ai-kingston' element={<FixYourSystemsBeforeAiKingston />} />
         <Route path="/about" element={<About />} />
         <Route path="/about-us" element={<About />} />
         <Route path="/contact" element={<Contact />} />
