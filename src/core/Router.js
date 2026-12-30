@@ -30,6 +30,9 @@ import WebsitesAndAiForKingstonEventPlannersCaterers from '../pages/blog/Website
 import WebsitesAndAiForJamaicanTourOperatorsDrivers from '../pages/blog/WebsitesAndAiForJamaicanTourOperatorsDrivers';
 import WebsitesAndAiForJamaicanHardwareStores from '../pages/blog/WebsitesAndAiForJamaicanHardwareStores';
 import WebsitesAndAiForJamaicanGuesthousesVillas from '../pages/blog/WebsitesAndAiForJamaicanGuesthousesVillas';
+import WebsitesAndAiForJamaicanCourierBarrelShipping from '../pages/blog/WebsitesAndAiForJamaicanCourierBarrelShipping';
+import WebsitesAndAiForJamaicanContractorsTradesmen from '../pages/blog/WebsitesAndAiForJamaicanContractorsTradesmen';
+import WebsitesAndAiForJamaicanCarWashesAutoDetailing from '../pages/blog/WebsitesAndAiForJamaicanCarWashesAutoDetailing';
 import Tutoring from '../pages/Tutoring';
 import Contact from '../pages/Contact';
 import Pay from '../pages/Pay';
@@ -64,6 +67,9 @@ export default function Router() {
         <Route path='/blog/websites-and-ai-for-jamaican-tour-operators-drivers' element={<WebsitesAndAiForJamaicanTourOperatorsDrivers />} />
         <Route path='/blog/websites-and-ai-for-jamaican-hardware-stores' element={<WebsitesAndAiForJamaicanHardwareStores />} />
         <Route path='/blog/websites-and-ai-for-jamaican-guesthouses-villas' element={<WebsitesAndAiForJamaicanGuesthousesVillas />} />
+        <Route path='/blog/websites-and-ai-for-jamaican-courier-barrel-shipping' element={<WebsitesAndAiForJamaicanCourierBarrelShipping />} />
+        <Route path='/blog/websites-and-ai-for-jamaican-contractors-tradesmen' element={<WebsitesAndAiForJamaicanContractorsTradesmen />} />
+        <Route path='/blog/websites-and-ai-for-jamaican-car-washes-auto-detailing' element={<WebsitesAndAiForJamaicanCarWashesAutoDetailing />} />
         <Route path="/about" element={<About />} />
         <Route path="/about-us" element={<About />} />
         <Route path="/contact" element={<Contact />} />

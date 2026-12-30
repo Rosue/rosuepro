@@ -1,6 +1,42 @@
 /** Publish dates from the git commits that added each article (YYYY-MM-DD). */
 const blogPosts = [
   {
+    path: '/blog/websites-and-ai-for-jamaican-courier-barrel-shipping',
+    datePublished: '2026-12-30',
+    cardTitle:
+      'Websites and AI for Jamaican Courier and Barrel Shipping Services: Faster Package Tracking, Fewer WhatsApp Calls',
+    cardExcerpt:
+      'Package tracking questions and customs inquiries keep phones ringing all day. Here is how a tracking portal, a WhatsApp AI chatbot and simple automations help Jamaican courier and barrel shipping companies deliver faster and cut customer service overhead.',
+    image: '/websites-and-ai-for-jamaican-courier-barrel-shipping.webp',
+    imageAlt:
+      'Smiling Jamaican courier and freight shipping coordinator at a Kingston depot counter with parcels and shipping barrels, holding a phone showing package tracking beside a logistics tablet.',
+    ctaLabel: 'Read the courier & shipping guide',
+  },
+  {
+    path: '/blog/websites-and-ai-for-jamaican-contractors-tradesmen',
+    datePublished: '2026-12-30',
+    cardTitle:
+      'Websites and AI for Jamaican Plumbers, Electricians and Contractors: Faster Quotes, More Confirmed Jobs',
+    cardExcerpt:
+      'You cannot safely answer calls while on a ladder or working with your tools. Here is how a professional trades website, a WhatsApp AI chatbot and automated quote follow-ups help Jamaican contractors win more high-paying jobs.',
+    image: '/websites-and-ai-for-jamaican-contractors-tradesmen.webp',
+    imageAlt:
+      'Smiling Jamaican contractor and tradesman in work gear at a residential renovation site with blueprints and a tablet, holding a smartphone showing a WhatsApp customer quote.',
+    ctaLabel: 'Read the contractors & tradesmen guide',
+  },
+  {
+    path: '/blog/websites-and-ai-for-jamaican-car-washes-auto-detailing',
+    datePublished: '2026-12-30',
+    cardTitle:
+      'Websites and AI for Jamaican Car Washes and Auto Detailing: More Booked Slots, Less Waiting on Site',
+    cardExcerpt:
+      'Stop losing weekend business to long wash-bay queues and quiet mid-week mornings. Here is how an online booking system, a WhatsApp AI chatbot and automated reminders help Jamaican car washes and detailers maximize revenue.',
+    image: '/websites-and-ai-for-jamaican-car-washes-auto-detailing.webp',
+    imageAlt:
+      'Smiling Jamaican auto detailing specialist in a branded polo shirt beside a gleaming luxury car in a clean Kingston detailing bay, holding a phone showing appointment bookings next to a tablet.',
+    ctaLabel: 'Read the car wash & detailing guide',
+  },
+  {
     path: '/blog/websites-and-ai-for-jamaican-guesthouses-villas',
     datePublished: '2026-12-30',
     cardTitle:
