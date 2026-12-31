@@ -79,7 +79,9 @@ const serviceCatalog = [
     name: 'Java tutoring & guided debugging',
     description: 'Online Java tutoring and guided debugging for learners worldwide.',
     offer: {
-      description: 'Get a quote per session — message us anytime on WhatsApp or email.',
+      price: '3500',
+      priceCurrency: 'JMD',
+      description: 'From J$3,500 / US$25 per 60-minute online session — book and pay online with WiPay.',
     },
   },
 ];

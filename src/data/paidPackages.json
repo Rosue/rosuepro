@@ -1,0 +1,145 @@
+[
+  {
+    "id": "java-single",
+    "category": "tutoring",
+    "name": "1-on-1 Java Tutoring Session",
+    "shortName": "Single Java Session",
+    "refPrefix": "JAVA-1",
+    "unit": "60-minute live online session",
+    "summary": "Work through Java concepts, OOP, assignments, or tricky errors live with a developer.",
+    "includes": [
+      "60-minute 1-on-1 online session via screen share",
+      "Java fundamentals, OOP, data structures, or guided debugging",
+      "Practical explanations tailored to your pace and questions"
+    ],
+    "notePlaceholder": "Preferred day/time, topic, or error you want to work on",
+    "nextStepHint": "Send us your preferred day/time and topic on WhatsApp so we can lock in your session link.",
+    "prices": {
+      "JMD": 3500,
+      "USD": 25
+    }
+  },
+  {
+    "id": "java-bundle-3",
+    "category": "tutoring",
+    "name": "3-Session Java Tutoring Bundle",
+    "shortName": "3-Session Java Bundle",
+    "badge": "Most popular",
+    "refPrefix": "JAVA-3",
+    "unit": "three 60-minute sessions · save J$1,000 / US$10",
+    "summary": "Steady weekly coaching for coursework, exam prep, or building a complete Java project.",
+    "includes": [
+      "Three 60-minute 1-on-1 sessions scheduled flexibly",
+      "Progress continuity across topics, labs, or capstone projects",
+      "Code review tips and study notes between sessions"
+    ],
+    "notePlaceholder": "Course/project focus and preferred days for your first session",
+    "nextStepHint": "Message us on WhatsApp to book your first of 3 sessions and share your syllabus or project goals.",
+    "prices": {
+      "JMD": 9500,
+      "USD": 65
+    }
+  },
+  {
+    "id": "java-express-debug",
+    "category": "tutoring",
+    "name": "Express \"Fix My Bug\" Java Session",
+    "shortName": "Express Bug Fix",
+    "badge": "Priority",
+    "refPrefix": "JAVA-FIX",
+    "unit": "priority 60-minute debugging slot",
+    "summary": "Stuck before a deadline? Get priority troubleshooting and a clear walkthrough of the fix.",
+    "includes": [
+      "Priority scheduling for urgent debugging sessions",
+      "Live root-cause diagnosis and step-by-step fix walkthrough",
+      "Clear explanation so you understand every line changed"
+    ],
+    "notePlaceholder": "Error message, deadline, and preferred urgent time slot",
+    "nextStepHint": "Message us right away on WhatsApp with your error screenshot or repo link so we can prioritise your slot.",
+    "prices": {
+      "JMD": 6000,
+      "USD": 40
+    }
+  },
+  {
+    "id": "website-audit",
+    "category": "starter",
+    "name": "Website Speed & Repair Audit",
+    "shortName": "Website Audit",
+    "refPrefix": "AUDIT",
+    "unit": "one-time diagnostic · creditable toward repair",
+    "summary": "Find out why your site is slow, broken on mobile, or missing enquiries — with a clear fix plan.",
+    "includes": [
+      "Speed, mobile layout, SEO, and broken-link check",
+      "Plain-English report with prioritised fixes and cost estimate",
+      "100% of the audit fee credited if you hire RosuePro for the repair"
+    ],
+    "notePlaceholder": "Your website URL and any issues you have noticed",
+    "nextStepHint": "Send us your website URL on WhatsApp if you didn't include it above — we deliver your audit within 48 hours.",
+    "prices": {
+      "JMD": 8000,
+      "USD": 55
+    }
+  },
+  {
+    "id": "promo-video-pack",
+    "category": "starter",
+    "name": "Promo Video Starter Pack",
+    "shortName": "Promo Video Pack",
+    "refPrefix": "VIDEO",
+    "unit": "1 business promo video · 9:16 + 16:9 cuts",
+    "summary": "A ready-to-post promo video for WhatsApp Status, Instagram/Facebook Reels, and your website.",
+    "includes": [
+      "Vertical 9:16 cut for Reels, Stories, and WhatsApp Status",
+      "Landscape 16:9 cut for Facebook feed and website embed",
+      "Burned-in captions, logo, background music, and clear CTA"
+    ],
+    "notePlaceholder": "Business name, offer to highlight, and where you will post it",
+    "nextStepHint": "Send your logo, photos, or screen recordings on WhatsApp so we can start editing your promo video.",
+    "prices": {
+      "JMD": 12000,
+      "USD": 80
+    }
+  },
+  {
+    "id": "gbp-setup",
+    "category": "starter",
+    "name": "Google Business Profile Setup",
+    "shortName": "Google Maps Setup",
+    "refPrefix": "GBP",
+    "unit": "one-time setup & optimisation",
+    "summary": "Guided ownership & verification walkthrough plus full Google Maps profile customisation.",
+    "includes": [
+      "Guided claim, ownership request, and verification prep (owner completes Google check)",
+      "Optimised description, categories, hours, services, and photo layout",
+      "Phone, WhatsApp, and website link connected properly"
+    ],
+    "notePlaceholder": "Business name, parish/location, and existing Maps link (if any)",
+    "nextStepHint": "Message us on WhatsApp with your business name and location to schedule your guided Google Maps setup.",
+    "prices": {
+      "JMD": 15000,
+      "USD": 100
+    }
+  },
+  {
+    "id": "landing-page-deposit",
+    "category": "starter",
+    "name": "Landing Page + WhatsApp Bot (50% Deposit)",
+    "shortName": "Landing Page + Bot Deposit",
+    "badge": "Lead package",
+    "refPrefix": "LPBOT-DEP",
+    "unit": "50% build deposit · full setup J$45,000 / US$300",
+    "summary": "Reserve your build slot for our signature responsive landing page and WhatsApp AI chatbot setup.",
+    "includes": [
+      "Locks in your project kickoff slot immediately",
+      "Responsive business landing page + WhatsApp FAQ chatbot setup",
+      "Remaining 50% balance due on delivery (monthly bot service quoted separately)"
+    ],
+    "notePlaceholder": "Business name, industry, and WhatsApp number for the chatbot",
+    "nextStepHint": "Your build slot is reserved! Message us on WhatsApp with your logo, services, and top customer FAQs to kick off.",
+    "prices": {
+      "JMD": 22500,
+      "USD": 150
+    }
+  }
+]

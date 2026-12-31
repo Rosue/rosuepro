@@ -13,6 +13,10 @@ export interface StoredPaymentInput {
   environment?: 'sandbox' | 'live';
   invoiceRef?: string;
   description?: string;
+  packageId?: string;
+  packageName?: string;
+  packageCategory?: 'tutoring' | 'starter';
+  bookingNote?: string;
   customerName: string;
   customerEmail: string;
   customerPhone?: string;
@@ -29,6 +33,10 @@ export interface StoredPaymentRecord {
   environment?: 'sandbox' | 'live';
   invoiceRef?: string;
   description?: string;
+  packageId?: string;
+  packageName?: string;
+  packageCategory?: 'tutoring' | 'starter';
+  bookingNote?: string;
   customerName: string;
   customerEmail: string;
   customerPhone?: string;
@@ -55,6 +63,10 @@ export async function savePaymentRecord(input: StoredPaymentInput): Promise<void
   if (input.environment) doc.environment = input.environment;
   if (input.invoiceRef) doc.invoiceRef = input.invoiceRef;
   if (input.description) doc.description = input.description;
+  if (input.packageId) doc.packageId = input.packageId;
+  if (input.packageName) doc.packageName = input.packageName;
+  if (input.packageCategory) doc.packageCategory = input.packageCategory;
+  if (input.bookingNote) doc.bookingNote = input.bookingNote;
   if (input.customerPhone) doc.customerPhone = input.customerPhone;
   if (input.checkoutUrl) doc.checkoutUrl = input.checkoutUrl;
   if (input.providerTransactionId) {
