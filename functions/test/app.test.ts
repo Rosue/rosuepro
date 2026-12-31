@@ -59,9 +59,10 @@ describe('resolveSafeReturnOrigin', () => {
 });
 
 describe('resolvePackageCharge', () => {
-  it('exposes tutoring and starter packages with JMD and USD prices', () => {
-    assert.ok(PAID_PACKAGES.length >= 7);
+  it('exposes starter packages with JMD and USD prices and no tutoring packages', () => {
+    assert.equal(PAID_PACKAGES.length, 4);
     for (const pkg of PAID_PACKAGES) {
+      assert.equal(pkg.category, 'starter');
       assert.ok(pkg.prices.JMD > 0);
       assert.ok(pkg.prices.USD > 0);
     }
@@ -69,15 +70,18 @@ describe('resolvePackageCharge', () => {
 
   it('resolves authoritative JMD and USD prices and combines booking note', () => {
     const jmd = resolvePackageCharge({
-      packageId: 'java-single',
+      packageId: 'website-audit',
       currency: 'JMD',
-      bookingNote: 'Saturday 2pm OOP inheritance',
+      bookingNote: 'https://example.com slow mobile checkout',
     });
     assert.equal(jmd.ok, true);
     if (jmd.ok) {
-      assert.equal(jmd.value.amount, 3500);
-      assert.equal(jmd.value.invoiceRef, 'JAVA-1');
-      assert.match(jmd.value.description, /1-on-1 Java Tutoring Session — Saturday 2pm OOP inheritance/);
+      assert.equal(jmd.value.amount, 8000);
+      assert.equal(jmd.value.invoiceRef, 'AUDIT');
+      assert.match(
+        jmd.value.description,
+        /Website Speed & Repair Audit — https:\/\/example\.com slow mobile checkout/
+      );
     }
 
     const usd = resolvePackageCharge({
@@ -92,14 +96,16 @@ describe('resolvePackageCharge', () => {
     }
   });
 
-  it('rejects unknown package IDs', () => {
-    const result = resolvePackageCharge({
-      packageId: 'non-existent-pack',
-      currency: 'JMD',
-    });
-    assert.equal(result.ok, false);
-    if (!result.ok) {
-      assert.equal(result.code, 'invalid_package');
+  it('rejects unknown or removed package IDs', () => {
+    for (const badId of ['non-existent-pack', 'java-single']) {
+      const result = resolvePackageCharge({
+        packageId: badId,
+        currency: 'JMD',
+      });
+      assert.equal(result.ok, false);
+      if (!result.ok) {
+        assert.equal(result.code, 'invalid_package');
+      }
     }
   });
 

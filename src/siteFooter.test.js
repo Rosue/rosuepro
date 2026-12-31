@@ -19,9 +19,10 @@ test('shared footer shows Discovery Bay address and footer nav without Resume', 
   expect(footer).toHaveTextContent(/Registered business address: Discovery Bay/i);
   expect(screen.getByRole('navigation', { name: 'Footer' })).toBeInTheDocument();
   expect(screen.queryByRole('link', { name: 'Resume' })).not.toBeInTheDocument();
+  expect(screen.queryByRole('link', { name: 'Tutoring' })).not.toBeInTheDocument();
   expect(screen.getByRole('link', { name: 'Blog' })).toHaveAttribute('href', '/blog');
-  expect(screen.getByRole('link', { name: 'Tutoring' })).toHaveAttribute('href', '/tutoring');
   expect(screen.getByRole('link', { name: 'About' })).toHaveAttribute('href', '/about');
+  expect(screen.getByRole('link', { name: 'Pay' })).toHaveAttribute('href', '/pay');
 });
 
 test('shared footer appears on contact and portfolio project pages', () => {

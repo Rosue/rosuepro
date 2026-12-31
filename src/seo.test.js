@@ -70,7 +70,8 @@ test('homepage includes ProfessionalService and service offers in structured dat
   const graph = JSON.parse(document.getElementById('seo-structured-data').textContent)['@graph'];
   expect(graph.some((item) => item['@type'] === 'ProfessionalService')).toBe(true);
   const services = graph.filter((item) => item['@type'] === 'Service');
-  expect(services.length).toBeGreaterThanOrEqual(7);
+  expect(services.length).toBeGreaterThanOrEqual(6);
+  expect(services.some((item) => /tutoring/i.test(item.name))).toBe(false);
   const leadPackage = services.find((item) => item.name === 'Landing page + WhatsApp chatbot setup');
   expect(leadPackage.offers.description).toMatch(/Get a quote/i);
   expect(leadPackage.offers.price).toBeUndefined();

@@ -54,7 +54,7 @@ function pageFor(pathname) {
     return {
       path: '/pay',
       title: 'Pay RosuePro Online | Secure Direct Payment',
-      description: 'Pay a RosuePro invoice, deposit, or tutoring session securely online via WiPay.',
+      description: 'Pay a RosuePro invoice, deposit, or starter package securely online via WiPay.',
       label: 'Pay RosuePro',
       noindex: true,
     };

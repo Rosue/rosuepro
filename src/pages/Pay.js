@@ -8,7 +8,6 @@ import {
   formatPackagePrice,
   getPackageById,
   starterPackages,
-  tutoringPackages,
 } from '../data/paidPackages';
 
 const INITIAL_FORM = {
@@ -150,7 +149,7 @@ export default function Pay() {
     setFieldErrors({});
     setSubmitError('');
     if (nextMode === 'package' && !selectedPackageId) {
-      setSelectedPackageId(tutoringPackages[0].id);
+      setSelectedPackageId(starterPackages[0].id);
     }
   }
 
@@ -339,9 +338,8 @@ export default function Pay() {
           <p className="pay-eyebrow">Direct Payment &amp; Instant Booking</p>
           <h1>Pay RosuePro securely online</h1>
           <p className="pay-sub">
-            Book a Java tutoring session, grab a fixed-price starter package, or pay an invoice
-            directly using our secure WiPay checkout. Your card details are entered only on WiPay’s
-            encrypted payment page.
+            Book a fixed-price starter package or pay an invoice directly using our secure WiPay
+            checkout. Your card details are entered only on WiPay’s encrypted payment page.
           </p>
         </section>
 
@@ -473,9 +471,7 @@ export default function Pay() {
                       className="contact-page-btn contact-page-btn--wa"
                       message={confirmedWhatsAppMessage}
                     >
-                      {confirmedPackage?.category === 'tutoring'
-                        ? 'Confirm session time on WhatsApp'
-                        : 'Send project details on WhatsApp'}
+                      {confirmedPackage ? 'Send project details on WhatsApp' : 'Message on WhatsApp'}
                     </WhatsAppButton>
                   </div>
                 </>
@@ -509,7 +505,7 @@ export default function Pay() {
               <h2>{mode === 'package' ? 'Choose a package' : 'Payment details'}</h2>
               <p className="pay-card-lead">
                 {mode === 'package'
-                  ? 'Select a Java tutoring or starter package below — pricing is verified automatically on our server.'
+                  ? 'Select a fixed-price starter package below — pricing is verified automatically on our server.'
                   : 'Enter the agreed amount and your contact info, then continue to secure checkout.'}
               </p>
 
@@ -537,35 +533,6 @@ export default function Pay() {
                           </option>
                         ))}
                       </select>
-                    </div>
-
-                    <div className="pay-package-group">
-                      <p className="pay-package-group__title">Java Tutoring &amp; Debugging</p>
-                      <div className="pay-package-grid">
-                        {tutoringPackages.map((pkg) => {
-                          const isSelected = selectedPackageId === pkg.id;
-                          return (
-                            <button
-                              key={pkg.id}
-                              type="button"
-                              className={`pay-package-option${isSelected ? ' pay-package-option--selected' : ''}`}
-                              aria-pressed={isSelected}
-                              onClick={() => handleSelectPackage(pkg.id)}
-                            >
-                              <span className="pay-package-option__top">
-                                <span className="pay-package-option__name">{pkg.shortName}</span>
-                                {pkg.badge && (
-                                  <span className="pay-package-option__badge">{pkg.badge}</span>
-                                )}
-                              </span>
-                              <span className="pay-package-option__price">
-                                {formatPackagePrice(pkg.prices[form.currency], form.currency)}
-                              </span>
-                              <span className="pay-package-option__unit">{pkg.unit}</span>
-                            </button>
-                          );
-                        })}
-                      </div>
                     </div>
 
                     <div className="pay-package-group">
@@ -605,9 +572,7 @@ export default function Pay() {
 
                     <div className="pay-field">
                       <label htmlFor="pay-booking-note">
-                        {selectedPackage?.category === 'tutoring'
-                          ? 'Preferred time & Java topic'
-                          : 'Business name, website URL, or notes'}{' '}
+                        Business name, website URL, or notes{' '}
                         <span className="pay-optional">(optional)</span>
                       </label>
                       <textarea
@@ -697,7 +662,7 @@ export default function Pay() {
                         id="pay-desc"
                         name="description"
                         maxLength={200}
-                        placeholder="e.g. Landing page deposit, chatbot setup, or Java tutoring"
+                        placeholder="e.g. Landing page deposit, website audit, or chatbot setup"
                         className="pay-textarea"
                         value={form.description}
                         onChange={handleChange}
