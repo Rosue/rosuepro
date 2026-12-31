@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { EmailWhatsAppActions, WhatsAppButton } from './ContactActions';
 import HeroVideo from './HeroVideo';
@@ -8,11 +8,20 @@ import {
 } from '../constants/leadPackage';
 import { GET_QUOTE_HREF, GET_QUOTE_LABEL } from '../constants/quote';
 import { WHATSAPP_DEFAULT_MESSAGE, buildWhatsAppUrl } from '../constants/whatsapp';
+import {
+  SUPPORTED_CURRENCIES,
+  buildPackageCheckoutPath,
+  formatPackagePrice,
+  getPackageById,
+  starterPackages,
+} from '../data/paidPackages';
 
 const offers = [
   {
     title: LEAD_PACKAGE_TITLE,
     leadPackage: true,
+    packageId: 'landing-page-deposit',
+    packageCtaLabel: 'Reserve build slot (50% deposit)',
     quoteHref: buildWhatsAppUrl(WHATSAPP_DEFAULT_MESSAGE),
     unit: 'landing page + WhatsApp chatbot setup',
     description:
@@ -50,6 +59,8 @@ const offers = [
   },
   {
     title: 'Google Business Profile (Google Maps)',
+    packageId: 'gbp-setup',
+    packageCtaLabel: 'Book GBP setup online',
     quoteHref: GET_QUOTE_HREF,
     unit: 'scope confirmed before we begin',
     description:
@@ -69,6 +80,8 @@ const offers = [
   {
     title: 'Promo videos',
     playBadge: true,
+    packageId: 'promo-video-pack',
+    packageCtaLabel: 'Order starter video pack',
     quoteHref: GET_QUOTE_HREF,
     unit: 'scope confirmed before we begin',
     description:
@@ -116,6 +129,9 @@ function QuoteLink({ href, className = 'service-price mt-3 mb-0 d-inline-block' 
 }
 
 export default function ServiceOfferings() {
+  const [starterCurrency, setStarterCurrency] = useState('JMD');
+  const altStarterCurrency = starterCurrency === 'JMD' ? 'USD' : 'JMD';
+
   return (
     <section className="service-offerings pb-5" id="services" aria-labelledby="services-heading">
       <HeroVideo>
@@ -141,49 +157,133 @@ export default function ServiceOfferings() {
       </HeroVideo>
       <div className="container pt-5">
         <div className="row row-cols-1 row-cols-lg-3 g-4">
-          {offers.map((offer) => (
-            <div className="col" key={offer.title}>
-              <article className={`card service-card h-100${offer.leadPackage ? ' service-card-lead' : ''}`}>
-                {offer.leadPackage ? (
-                  <div className="service-card-lead-badge text-center py-2">Lead package</div>
-                ) : null}
-                <div className="card-body p-4 d-flex flex-column">
-                  <h2 className={`h4${offer.playBadge ? ' service-card-title-badge' : ''}`}>
-                    {offer.playBadge ? (
-                      <span className="service-play-badge" aria-hidden="true">
-                        <svg width="12" height="12" viewBox="0 0 12 12" focusable="false"><path d="M3 1.5v9l7.5-4.5z" fill="currentColor" /></svg>
-                      </span>
-                    ) : null}
-                    {offer.title}
-                  </h2>
-                  <QuoteLink href={offer.quoteHref} />
-                  <p className="small text-secondary">{offer.unit}</p>
-                  <p>{offer.description}</p>
-                  <ul className="ps-3">{offer.includes.map((item) => <li className="mb-2" key={item}>{item}</li>)}</ul>
-                  <p className="small text-secondary">{offer.note}</p>
-                  <EmailWhatsAppActions
-                    className="contact-actions d-flex flex-column gap-2 mt-auto"
-                    mailtoHref={`mailto:rosuepro@gmail.com?subject=${encodeURIComponent(offer.subject)}&body=${encodeURIComponent(offer.body)}`}
-                    mailLabel={offer.action}
-                    whatsappMessage={offer.whatsappMessage ?? offer.body}
-                    buttonClassEmail="btn btn-primary btn-whatsapp-pair w-100"
-                    buttonClassWhatsApp="btn btn-whatsapp btn-whatsapp-pair w-100"
-                  />
-                </div>
-              </article>
-            </div>
-          ))}
+          {offers.map((offer) => {
+            const linkedPkg = offer.packageId ? getPackageById(offer.packageId) : null;
+            return (
+              <div className="col" key={offer.title}>
+                <article className={`card service-card h-100${offer.leadPackage ? ' service-card-lead' : ''}`}>
+                  {offer.leadPackage ? (
+                    <div className="service-card-lead-badge text-center py-2">Lead package</div>
+                  ) : null}
+                  <div className="card-body p-4 d-flex flex-column">
+                    <h2 className={`h4${offer.playBadge ? ' service-card-title-badge' : ''}`}>
+                      {offer.playBadge ? (
+                        <span className="service-play-badge" aria-hidden="true">
+                          <svg width="12" height="12" viewBox="0 0 12 12" focusable="false"><path d="M3 1.5v9l7.5-4.5z" fill="currentColor" /></svg>
+                        </span>
+                      ) : null}
+                      {offer.title}
+                    </h2>
+                    <QuoteLink href={offer.quoteHref} />
+                    <p className="small text-secondary">{offer.unit}</p>
+                    <p>{offer.description}</p>
+                    <ul className="ps-3">{offer.includes.map((item) => <li className="mb-2" key={item}>{item}</li>)}</ul>
+                    <p className="small text-secondary">{offer.note}</p>
+                    <div className="mt-auto d-flex flex-column gap-2">
+                      {linkedPkg ? (
+                        <Link
+                          to={buildPackageCheckoutPath(linkedPkg.id, starterCurrency)}
+                          className="btn btn-outline-primary btn-whatsapp-pair w-100"
+                        >
+                          {offer.packageCtaLabel} — {formatPackagePrice(linkedPkg.prices[starterCurrency], starterCurrency)}
+                        </Link>
+                      ) : null}
+                      <EmailWhatsAppActions
+                        className="contact-actions d-flex flex-column gap-2"
+                        mailtoHref={`mailto:rosuepro@gmail.com?subject=${encodeURIComponent(offer.subject)}&body=${encodeURIComponent(offer.body)}`}
+                        mailLabel={offer.action}
+                        whatsappMessage={offer.whatsappMessage ?? offer.body}
+                        buttonClassEmail="btn btn-primary btn-whatsapp-pair w-100"
+                        buttonClassWhatsApp="btn btn-whatsapp btn-whatsapp-pair w-100"
+                      />
+                    </div>
+                  </div>
+                </article>
+              </div>
+            );
+          })}
         </div>
         <p className="text-center small mt-4 mb-0">
           {GET_QUOTE_LABEL} on WhatsApp or email — we confirm scope and timing personally.
         </p>
+
+        <section
+          className="starter-packages-band mt-5 p-4 p-md-5"
+          id="starter-packages"
+          aria-labelledby="starter-packages-heading"
+        >
+          <div className="d-flex flex-column flex-md-row align-items-md-end justify-content-between gap-3 mb-4">
+            <div>
+              <p className="service-eyebrow mb-1">INSTANT WIPAY CHECKOUT · JMD &amp; USD</p>
+              <h2 id="starter-packages-heading" className="h3 mb-1">
+                Fixed-price starter packages
+              </h2>
+              <p className="text-secondary mb-0">
+                Skip the back-and-forth — pick a ready-to-go package and pay securely online with WiPay.
+              </p>
+            </div>
+            <div className="currency-toggle" role="group" aria-label="Starter package currency">
+              {SUPPORTED_CURRENCIES.map((code) => (
+                <button
+                  key={code}
+                  type="button"
+                  className={`currency-toggle__btn${starterCurrency === code ? ' currency-toggle__btn--active' : ''}`}
+                  aria-pressed={starterCurrency === code}
+                  onClick={() => setStarterCurrency(code)}
+                >
+                  {code}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div className="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-4">
+            {starterPackages.map((pkg) => {
+              const priceLabel = formatPackagePrice(pkg.prices[starterCurrency], starterCurrency);
+              const altPriceLabel = formatPackagePrice(pkg.prices[altStarterCurrency], altStarterCurrency);
+              const isLead = pkg.id === 'landing-page-deposit';
+
+              return (
+                <div className="col" key={pkg.id}>
+                  <article className={`card service-card h-100${isLead ? ' service-card-lead' : ''}`}>
+                    {pkg.badge ? (
+                      <div className="service-card-lead-badge text-center py-2">{pkg.badge}</div>
+                    ) : null}
+                    <div className="card-body p-4 d-flex flex-column">
+                      <h3 className="h5 fw-bold">{pkg.name}</h3>
+                      <p className="service-price mt-2 mb-0">{priceLabel}</p>
+                      <p className="small text-secondary mb-3">
+                        {pkg.unit} · {altPriceLabel}
+                      </p>
+                      <p className="small mb-3">{pkg.summary}</p>
+                      <ul className="ps-3 small mb-4">
+                        {pkg.includes.map((item) => (
+                          <li className="mb-1" key={item}>
+                            {item}
+                          </li>
+                        ))}
+                      </ul>
+                      <Link
+                        to={buildPackageCheckoutPath(pkg.id, starterCurrency)}
+                        className="btn btn-primary btn-whatsapp-pair w-100 mt-auto"
+                      >
+                        Pay {priceLabel} with WiPay
+                      </Link>
+                    </div>
+                  </article>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+
         <p className="text-center mt-4">
           <Link to={{ pathname: '/', hash: '#portfolio' }}>View portfolio examples</Link> or <Link to="/about">learn more about RosuePro</Link>.
         </p>
         <div className="service-next-steps mt-4 p-4">
           <h2 className="h4">A simple way to get started</h2>
           <p className="mb-2">
-            Choose an offer and describe what you need. We’ll agree on scope and timing before we start.
+            Choose a fixed-price starter package above or describe what you need for a custom build. We’ll agree on scope and timing before we start.
           </p>
           <EmailWhatsAppActions
             className="contact-actions d-flex flex-column flex-sm-row flex-wrap gap-2 mb-3"
@@ -192,7 +292,7 @@ export default function ServiceOfferings() {
             whatsappMessage="Hi RosuePro,\n\nI need a custom quote for website or chatbot work.\nWhat I need: \n"
           />
           <p className="mb-0 small text-secondary">
-            Also offering <Link to="/tutoring">Java tutoring for learners</Link> — separate from our business website packages.
+            Also offering <Link to="/tutoring">Java tutoring for learners</Link> with instant WiPay booking — separate from our business website packages.
           </p>
         </div>
       </div>

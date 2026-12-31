@@ -6,6 +6,10 @@ import helmet from 'helmet';
 import { z } from 'zod';
 import { getPayConfig } from './config';
 import {
+  PAID_PACKAGES,
+  resolvePackageCharge,
+} from './packageCatalog';
+import {
   createProcessorPayment,
   fetchProcessorPaymentStatus,
   ProcessorApiError,
@@ -18,30 +22,43 @@ import {
 const PAYMENT_ID_REGEX = /^pay_[a-zA-Z0-9_-]{6,64}$/;
 const PREVIEW_ORIGIN_REGEX = /^https:\/\/rosuepro-38811--[a-z0-9-]+\.web\.app$/;
 
-const createDirectPaymentSchema = z.object({
-  amount: z.coerce
-    .number()
-    .finite()
-    .min(1, 'Amount must be at least 1.')
-    .max(5_000_000, 'Amount exceeds the online payment limit.'),
-  currency: z.enum(['JMD', 'USD']).default('JMD'),
-  description: z.string().trim().max(200).optional(),
-  invoiceRef: z
-    .string()
-    .trim()
-    .max(64)
-    .regex(/^[a-zA-Z0-9._\-/ ]*$/, 'Reference contains invalid characters.')
-    .optional(),
-  customerName: z.string().trim().min(2, 'Please enter your name.').max(120),
-  customerEmail: z
-    .string()
-    .trim()
-    .email('Please enter a valid email address.')
-    .max(254),
-  customerPhone: z.string().trim().max(32).optional(),
-  returnOrigin: z.string().trim().max(255).optional(),
-  idempotencyKey: z.string().trim().min(8).max(128).optional(),
-});
+const createDirectPaymentSchema = z
+  .object({
+    packageId: z.string().trim().min(1).max(64).optional(),
+    amount: z.coerce
+      .number()
+      .finite()
+      .min(1, 'Amount must be at least 1.')
+      .max(5_000_000, 'Amount exceeds the online payment limit.')
+      .optional(),
+    currency: z.enum(['JMD', 'USD']).default('JMD'),
+    description: z.string().trim().max(200).optional(),
+    bookingNote: z.string().trim().max(200).optional(),
+    invoiceRef: z
+      .string()
+      .trim()
+      .max(64)
+      .regex(/^[a-zA-Z0-9._\-/ ]*$/, 'Reference contains invalid characters.')
+      .optional(),
+    customerName: z.string().trim().min(2, 'Please enter your name.').max(120),
+    customerEmail: z
+      .string()
+      .trim()
+      .email('Please enter a valid email address.')
+      .max(254),
+    customerPhone: z.string().trim().max(32).optional(),
+    returnOrigin: z.string().trim().max(255).optional(),
+    idempotencyKey: z.string().trim().min(8).max(128).optional(),
+  })
+  .superRefine((value, ctx) => {
+    if (!value.packageId && value.amount === undefined) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ['amount'],
+        message: 'Amount must be at least 1.',
+      });
+    }
+  });
 
 export function resolveSafeReturnOrigin(
   requested: string | undefined,
@@ -144,6 +161,12 @@ export function createApp(): express.Express {
     });
   });
 
+  app.get('/api/pay/packages', (_req, res) => {
+    res.status(200).json({
+      packages: PAID_PACKAGES,
+    });
+  });
+
   app.post('/api/pay/create', createLimiter, async (req, res, next) => {
     try {
       const parsed = createDirectPaymentSchema.safeParse(req.body);
@@ -164,8 +187,41 @@ export function createApp(): express.Express {
         config.defaultReturnOrigin
       );
 
-      const amount = Math.round(data.amount * 100) / 100;
-      const orderId = buildOrderId(data.invoiceRef);
+      let amount: number;
+      let invoiceRef = data.invoiceRef?.trim() || undefined;
+      let description = data.description?.trim() || undefined;
+      let packageId: string | undefined;
+      let packageName: string | undefined;
+      let packageCategory: 'tutoring' | 'starter' | undefined;
+      const bookingNote = data.bookingNote?.trim() || undefined;
+
+      if (data.packageId) {
+        const resolved = resolvePackageCharge({
+          packageId: data.packageId,
+          currency: data.currency,
+          clientAmount: data.amount,
+          invoiceRef: data.invoiceRef,
+          bookingNote,
+          description: data.description,
+        });
+        if (!resolved.ok) {
+          res.status(400).json({
+            error: resolved.code,
+            message: resolved.message,
+          });
+          return;
+        }
+        amount = resolved.value.amount;
+        invoiceRef = resolved.value.invoiceRef;
+        description = resolved.value.description;
+        packageId = resolved.value.pkg.id;
+        packageName = resolved.value.pkg.name;
+        packageCategory = resolved.value.pkg.category;
+      } else {
+        amount = Math.round((data.amount as number) * 100) / 100;
+      }
+
+      const orderId = buildOrderId(invoiceRef);
       const idempotencyKey =
         req.header('idempotency-key')?.trim() ||
         data.idempotencyKey ||
@@ -177,13 +233,19 @@ export function createApp(): express.Express {
         .slice(0, 24);
 
       const metadata: Record<string, string> = {
-        source: 'rosuepro_direct_pay',
+        source: packageId ? `rosuepro_package_${packageCategory}` : 'rosuepro_direct_pay',
       };
-      if (data.invoiceRef && data.invoiceRef.trim()) {
-        metadata.invoiceRef = data.invoiceRef.trim().slice(0, 64);
+      if (packageId) {
+        metadata.packageId = packageId;
       }
-      if (data.description && data.description.trim()) {
-        metadata.description = data.description.trim().slice(0, 128);
+      if (packageName) {
+        metadata.packageName = packageName.slice(0, 128);
+      }
+      if (invoiceRef) {
+        metadata.invoiceRef = invoiceRef.slice(0, 64);
+      }
+      if (description) {
+        metadata.description = description.slice(0, 128);
       }
 
       const payment = await createProcessorPayment({
@@ -198,7 +260,7 @@ export function createApp(): express.Express {
           data.customerPhone && data.customerPhone.length >= 5
             ? data.customerPhone
             : undefined,
-        description: data.description || undefined,
+        description,
         idempotencyKey,
         metadata,
       });
@@ -211,8 +273,12 @@ export function createApp(): express.Express {
           currency: payment.currency,
           status: payment.status,
           environment: payment.environment,
-          invoiceRef: data.invoiceRef?.trim() || undefined,
-          description: data.description?.trim() || undefined,
+          invoiceRef,
+          description,
+          packageId,
+          packageName,
+          packageCategory,
+          bookingNote,
           customerName: data.customerName,
           customerEmail: data.customerEmail,
           customerPhone: data.customerPhone?.trim() || undefined,
@@ -235,6 +301,7 @@ export function createApp(): express.Express {
         status: payment.status,
         environment: payment.environment,
         checkoutUrl: payment.checkoutUrl,
+        ...(packageId ? { packageId, packageName, packageCategory } : {}),
       });
     } catch (err) {
       next(err);
@@ -282,6 +349,10 @@ export function createApp(): express.Express {
         providerTransactionId: payment.providerTransactionId,
         ...(stored?.invoiceRef ? { invoiceRef: stored.invoiceRef } : {}),
         ...(stored?.description ? { description: stored.description } : {}),
+        ...(stored?.packageId ? { packageId: stored.packageId } : {}),
+        ...(stored?.packageName ? { packageName: stored.packageName } : {}),
+        ...(stored?.packageCategory ? { packageCategory: stored.packageCategory } : {}),
+        ...(stored?.bookingNote ? { bookingNote: stored.bookingNote } : {}),
       });
     } catch (err) {
       next(err);
