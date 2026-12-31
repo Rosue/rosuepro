@@ -33,7 +33,6 @@ import WebsitesAndAiForJamaicanGuesthousesVillas from '../pages/blog/WebsitesAnd
 import WebsitesAndAiForJamaicanCourierBarrelShipping from '../pages/blog/WebsitesAndAiForJamaicanCourierBarrelShipping';
 import WebsitesAndAiForJamaicanContractorsTradesmen from '../pages/blog/WebsitesAndAiForJamaicanContractorsTradesmen';
 import WebsitesAndAiForJamaicanCarWashesAutoDetailing from '../pages/blog/WebsitesAndAiForJamaicanCarWashesAutoDetailing';
-import Tutoring from '../pages/Tutoring';
 import Contact from '../pages/Contact';
 import Pay from '../pages/Pay';
 
@@ -74,7 +73,6 @@ export default function Router() {
         <Route path="/about-us" element={<About />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/pay" element={<Pay />} />
-        <Route path="/tutoring" element={<Tutoring />} />
         <Route path="*" element={<NotFound />} />
     </Routes>
     <ContactPageFooter />

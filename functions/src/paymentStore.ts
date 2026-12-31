@@ -15,7 +15,7 @@ export interface StoredPaymentInput {
   description?: string;
   packageId?: string;
   packageName?: string;
-  packageCategory?: 'tutoring' | 'starter';
+  packageCategory?: 'starter';
   bookingNote?: string;
   customerName: string;
   customerEmail: string;
@@ -35,7 +35,7 @@ export interface StoredPaymentRecord {
   description?: string;
   packageId?: string;
   packageName?: string;
-  packageCategory?: 'tutoring' | 'starter';
+  packageCategory?: 'starter';
   bookingNote?: string;
   customerName: string;
   customerEmail: string;

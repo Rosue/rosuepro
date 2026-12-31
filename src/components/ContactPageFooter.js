@@ -11,7 +11,6 @@ export default function ContactPageFooter() {
           </Link>
           <nav aria-label="Footer">
             <Link to="/blog">Blog</Link>
-            <Link to="/tutoring">Tutoring</Link>
             <Link to="/about">About</Link>
             <Link to="/pay">Pay</Link>
           </nav>

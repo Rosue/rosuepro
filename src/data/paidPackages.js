@@ -35,7 +35,6 @@ function buildPackageCheckoutPath(packageId, currency = 'JMD') {
 module.exports = {
   SUPPORTED_CURRENCIES,
   paidPackages,
-  tutoringPackages: getPackagesByCategory('tutoring'),
   starterPackages: getPackagesByCategory('starter'),
   getPackageById,
   getPackagesByCategory,

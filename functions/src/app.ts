@@ -192,7 +192,7 @@ export function createApp(): express.Express {
       let description = data.description?.trim() || undefined;
       let packageId: string | undefined;
       let packageName: string | undefined;
-      let packageCategory: 'tutoring' | 'starter' | undefined;
+      let packageCategory: 'starter' | undefined;
       const bookingNote = data.bookingNote?.trim() || undefined;
 
       if (data.packageId) {

@@ -10,7 +10,6 @@ const routeSourceFiles = {
   '/portfolio': 'src/pages/Portforlio.js',
   '/blog': 'src/pages/Blog.js',
   '/about': 'src/pages/About.js',
-  '/tutoring': 'src/pages/Tutoring.js',
 };
 
 function gitLastMod(relativePath) {
