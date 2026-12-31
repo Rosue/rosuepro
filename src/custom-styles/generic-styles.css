@@ -256,6 +256,26 @@ main .card-img-top { height: auto; }
   align-self: center;
 }
 
+.blog-controls {
+  max-width: 36rem;
+  scroll-margin-top: 6rem;
+}
+
+.blog-pagination .page-link {
+  color: var(--main-hard);
+}
+
+.blog-pagination .page-item.active .page-link {
+  background-color: var(--main-colour);
+  border-color: var(--main-colour);
+  color: #fff;
+}
+
+.blog-pagination .page-link:focus-visible {
+  outline: 3px solid var(--main-colour);
+  outline-offset: 2px;
+}
+
 /* Portfolio grid / home showcase cards — action & share area */
 .portfolio-client-grid .portfolio-project-card,
 .portfolio-demos-band .portfolio-project-card,
