@@ -1,6 +1,18 @@
 /** Publish dates from the git commits that added each article (YYYY-MM-DD). */
 const blogPosts = [
   {
+    path: '/blog/crm-digital-tools-jamaican-msmes',
+    datePublished: '2026-12-31',
+    cardTitle:
+      'Why Over 100 Jamaican MSMEs Just Adopted CRMs and Digital Tools — And What Kingston Businesses Should Do Next',
+    cardExcerpt:
+      'According to new JIS and JBDC data, customer relationship management (CRM) and automated scheduling led recent digital adoption among Jamaican small businesses. Here is how Kingston entrepreneurs can capture leads, automate WhatsApp follow-ups, and manage customers without complex software.',
+    image: '/crm-digital-tools-jamaican-msmes.webp',
+    imageAlt:
+      'Smiling Jamaican small business owner reviewing customer bookings and WhatsApp leads on a tablet at a modern Kingston office desk overlooking the city, with a smartphone and laptop nearby.',
+    ctaLabel: 'Read the Jamaican MSME CRM & digital tools guide',
+  },
+  {
     path: '/blog/fix-your-systems-before-ai-kingston',
     datePublished: '2026-12-30',
     cardTitle:
