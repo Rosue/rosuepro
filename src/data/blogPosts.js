@@ -1,6 +1,42 @@
 /** Publish dates from the git commits that added each article (YYYY-MM-DD). */
 const blogPosts = [
   {
+    path: '/blog/websites-and-ai-for-jamaican-bakeries-cafes',
+    datePublished: '2026-12-31',
+    cardTitle:
+      'Websites and AI for Jamaican Bakeries and Cafes: More Custom Cake Orders, Faster Daily Pickups',
+    cardExcerpt:
+      'Baking fresh bread and decorating celebration cakes leaves no time to answer repetitive WhatsApp messages about flavours, prices and pickup times. Here is how a bakery website, a WhatsApp AI chatbot and simple automations help Jamaican bakeries and cafes boost orders and streamline daily pickups.',
+    image: '/websites-and-ai-for-jamaican-bakeries-cafes.webp',
+    imageAlt:
+      'Smiling Jamaican bakery and cafe owner behind a pastry display counter with Jamaican patties and an elegant celebration cake, holding a phone with a WhatsApp order next to a bakery website tablet.',
+    ctaLabel: 'Read the bakeries & cafes guide',
+  },
+  {
+    path: '/blog/websites-and-ai-for-jamaican-pharmacies',
+    datePublished: '2026-12-31',
+    cardTitle:
+      'Websites and AI for Jamaican Pharmacies: Faster Prescription Refills, Fewer Front-Desk Delays',
+    cardExcerpt:
+      'Pharmacists and technicians spend hours answering phone calls asking if prescriptions are ready or if items are in stock. Here is how a pharmacy website, a WhatsApp AI refill assistant and simple automations help Jamaican community pharmacies serve patients faster and reduce dispensary counter queues.',
+    image: '/websites-and-ai-for-jamaican-pharmacies.webp',
+    imageAlt:
+      'Smiling Jamaican pharmacist in a clean dispensary counter holding a phone showing a prescription refill notification next to a digital pharmacy portal tablet.',
+    ctaLabel: 'Read the pharmacy guide',
+  },
+  {
+    path: '/blog/websites-and-ai-for-jamaican-photographers-videographers',
+    datePublished: '2026-12-31',
+    cardTitle:
+      'Websites and AI for Jamaican Photographers and Videographers: More Booked Shoots, Faster Client Deliveries',
+    cardExcerpt:
+      'Stop letting shoot enquiries slip away while you are on set or editing late into the night. Here is how a portfolio website, an AI WhatsApp booking assistant and automated workflows help Jamaican photographers and videographers lock in deposits and deliver galleries faster.',
+    image: '/websites-and-ai-for-jamaican-photographers-videographers.webp',
+    imageAlt:
+      'Smiling Jamaican photographer and videographer in a Kingston creative studio with camera and lighting gear, holding a phone showing a shoot booking next to a laptop displaying a portfolio gallery.',
+    ctaLabel: 'Read the photographers & videographers guide',
+  },
+  {
     path: '/blog/fix-your-systems-before-ai-kingston',
     datePublished: '2026-12-30',
     cardTitle:
