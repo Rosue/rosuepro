@@ -33,7 +33,7 @@ const blogPosts = [
       'Stop letting shoot enquiries slip away while you are on set or editing late into the night. Here is how a portfolio website, an AI WhatsApp booking assistant and automated workflows help Jamaican photographers and videographers lock in deposits and deliver galleries faster.',
     image: '/websites-and-ai-for-jamaican-photographers-videographers.webp',
     imageAlt:
-      'Smiling Jamaican photographer and videographer in a Kingston creative studio with camera and lighting gear, holding a phone showing a shoot booking next to a laptop displaying a photo portfolio.',
+      'Smiling Jamaican photographer and videographer in a Kingston creative studio with camera and lighting gear, holding a phone showing a shoot booking next to a laptop displaying a portfolio gallery.',
     ctaLabel: 'Read the photographers & videographers guide',
   },
   {

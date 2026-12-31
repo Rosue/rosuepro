@@ -16,7 +16,7 @@ export default function WebsitesAndAiForJamaicanPhotographersVideographers() {
       <BlogArticleShare variant="compact" />
 
       <Container className='p-3 px-5 bg-light rounded mt-5'>
-          <img src="/websites-and-ai-for-jamaican-photographers-videographers.webp" className="card-img-top mb-4" alt="Smiling Jamaican photographer and videographer in a Kingston creative studio with camera and lighting gear, holding a phone showing a shoot booking next to a laptop displaying a photo portfolio." width="1200" height="675" loading="lazy" decoding="async" />
+          <img src="/websites-and-ai-for-jamaican-photographers-videographers.webp" className="card-img-top mb-4" alt="Smiling Jamaican photographer and videographer in a Kingston creative studio with camera and lighting gear, holding a phone showing a shoot booking next to a laptop displaying a portfolio gallery." width="1200" height="675" loading="lazy" decoding="async" />
           <div className="card-body">
 
           <p className="lead">Whether you are capturing destination weddings in Negril and Ocho Rios, directing corporate commercials in New Kingston, filming music videos, or managing portrait sessions in your studio, your best hours are spent behind a camera lens or color-grading footage in an editing suite. But while you are shooting, potential clients are messaging on Instagram and WhatsApp asking: &quot;How much for a 2-hour birthday photoshoot?&quot;, &quot;Are you free this Saturday?&quot;, and &quot;When will my graduation preview gallery be ready?&quot;.</p>
