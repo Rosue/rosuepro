@@ -220,6 +220,30 @@
     "imageAlt": "Smiling Jamaican small business owner at a sunlit Kingston office desk with the Blue Mountains outside the window, sketching a workflow diagram beside a laptop showing a clean website and spreadsheet dashboard and a smartphone with a WhatsApp business chat.",
     "type": "article"
   },
+  "/blog/websites-and-ai-for-jamaican-bakeries-cafes": {
+    "title": "Websites & AI for Jamaican Bakeries & Cafes | RosuePro",
+    "description": "How Jamaican bakeries, pastry shops and cafes use an online ordering catalog, a WhatsApp AI chatbot and pickup automations to capture custom cake orders and cut phone tag.",
+    "label": "Jamaican bakeries & cafes",
+    "image": "/websites-and-ai-for-jamaican-bakeries-cafes.webp",
+    "imageAlt": "Smiling Jamaican bakery and cafe owner behind a pastry display counter with Jamaican patties and an elegant celebration cake, holding a phone with a WhatsApp order next to a bakery website tablet.",
+    "type": "article"
+  },
+  "/blog/websites-and-ai-for-jamaican-pharmacies": {
+    "title": "Websites & AI for Jamaican Pharmacies | RosuePro",
+    "description": "How Jamaican community pharmacies use digital prescription uploads, a WhatsApp AI chatbot and pickup notifications to cut dispensary queues and improve patient care.",
+    "label": "Jamaican pharmacies & healthcare",
+    "image": "/websites-and-ai-for-jamaican-pharmacies.webp",
+    "imageAlt": "Smiling Jamaican pharmacist in a clean dispensary counter holding a phone showing a prescription refill notification next to a digital pharmacy portal tablet.",
+    "type": "article"
+  },
+  "/blog/websites-and-ai-for-jamaican-photographers-videographers": {
+    "title": "Websites & AI for Jamaican Photographers & Videographers | RosuePro",
+    "description": "How Jamaican photographers and videographers use a high-speed portfolio site, an AI WhatsApp booking assistant and delivery automations to secure deposits and book more shoots.",
+    "label": "Jamaican photographers & videographers",
+    "image": "/websites-and-ai-for-jamaican-photographers-videographers.webp",
+    "imageAlt": "Smiling Jamaican photographer and videographer in a Kingston creative studio with camera and lighting gear, holding a phone showing a shoot booking next to a laptop displaying a portfolio gallery.",
+    "type": "article"
+  },
   "/blog/crm-digital-tools-jamaican-msmes": {
     "title": "Why 100+ Jamaican MSMEs Are Adopting CRMs & Digital Tools | RosuePro",
     "description": "Over 100 Jamaican MSMEs adopted digital tools under JBDC's EU project, with CRM leading the way. Here is how Kingston businesses can organize leads, bookings and WhatsApp replies.",

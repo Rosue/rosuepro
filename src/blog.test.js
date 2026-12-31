@@ -49,17 +49,23 @@ test('navigates between pages with page numbers, Next, and Previous', () => {
   expect(screen.getByText(allPosts[POSTS_PER_PAGE].cardTitle)).toBeInTheDocument();
   expect(screen.queryByText(allPosts[0].cardTitle)).not.toBeInTheDocument();
 
-  fireEvent.click(within(pagination).getByRole('button', { name: 'Next page' }));
+  for (let page = 3; page <= totalPages; page += 1) {
+    fireEvent.click(within(pagination).getByRole('button', { name: 'Next page' }));
 
-  const lastStart = (totalPages - 1) * POSTS_PER_PAGE + 1;
-  expect(
-    screen.getByText(`Showing ${lastStart}–${totalPosts} of ${totalPosts} guides`)
-  ).toBeInTheDocument();
+    const pageStart = (page - 1) * POSTS_PER_PAGE + 1;
+    const pageEnd = Math.min(page * POSTS_PER_PAGE, totalPosts);
+    expect(
+      screen.getByText(`Showing ${pageStart}–${pageEnd} of ${totalPosts} guides`)
+    ).toBeInTheDocument();
+  }
   expect(within(pagination).getByText('Next').closest('li')).toHaveClass('disabled');
 
   fireEvent.click(within(pagination).getByRole('button', { name: 'Previous page' }));
+  const prevPage = totalPages - 1;
+  const prevStart = (prevPage - 1) * POSTS_PER_PAGE + 1;
+  const prevEnd = Math.min(prevPage * POSTS_PER_PAGE, totalPosts);
   expect(
-    screen.getByText(`Showing ${POSTS_PER_PAGE + 1}–${POSTS_PER_PAGE * 2} of ${totalPosts} guides`)
+    screen.getByText(`Showing ${prevStart}–${prevEnd} of ${totalPosts} guides`)
   ).toBeInTheDocument();
 });
 
