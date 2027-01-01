@@ -1,7 +1,7 @@
 import rawPackages from './paidPackages.json';
 
 export type SupportedCurrency = 'JMD' | 'USD';
-export type PackageCategory = 'tutoring' | 'starter';
+export type PackageCategory = 'starter';
 
 export interface PaidPackage {
   id: string;

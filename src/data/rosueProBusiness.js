@@ -74,16 +74,6 @@ const serviceCatalog = [
       description: 'Get a quote for a scoped website or WhatsApp bot.',
     },
   },
-  {
-    id: 'java-tutoring',
-    name: 'Java tutoring & guided debugging',
-    description: 'Online Java tutoring and guided debugging for learners worldwide.',
-    offer: {
-      price: '3500',
-      priceCurrency: 'JMD',
-      description: 'From J$3,500 / US$25 per 60-minute online session — book and pay online with WiPay.',
-    },
-  },
 ];
 
 module.exports = {

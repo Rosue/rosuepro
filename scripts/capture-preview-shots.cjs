@@ -14,7 +14,6 @@ const captures = [
   { name: 'hero', path: '/', viewport: { width: 1280, height: 800 }, clip: { x: 0, y: 0, width: 1280, height: 800 } },
   { name: 'hero-mobile', path: '/', viewport: { width: 390, height: 844 }, clip: { x: 0, y: 0, width: 390, height: 700 } },
   { name: 'portfolio', path: '/#portfolio', viewport: { width: 1280, height: 800 }, selector: '#portfolio' },
-  { name: 'tutoring', path: '/tutoring', viewport: { width: 1280, height: 800 }, selector: '.tutoring-page' },
   { name: 'footer', path: '/', viewport: { width: 1280, height: 900 }, selector: 'footer' },
 ];
 

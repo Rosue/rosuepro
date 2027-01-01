@@ -286,14 +286,11 @@ export default function ServiceOfferings() {
             Choose a fixed-price starter package above or describe what you need for a custom build. We’ll agree on scope and timing before we start.
           </p>
           <EmailWhatsAppActions
-            className="contact-actions d-flex flex-column flex-sm-row flex-wrap gap-2 mb-3"
+            className="contact-actions d-flex flex-column flex-sm-row flex-wrap gap-2 mb-0"
             mailtoHref="mailto:rosuepro@gmail.com?subject=Custom%20development%20enquiry"
             mailLabel="Ask for a custom quote"
             whatsappMessage="Hi RosuePro,\n\nI need a custom quote for website or chatbot work.\nWhat I need: \n"
           />
-          <p className="mb-0 small text-secondary">
-            Also offering <Link to="/tutoring">Java tutoring for learners</Link> with instant WiPay booking — separate from our business website packages.
-          </p>
         </div>
       </div>
     </section>
