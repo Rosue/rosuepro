@@ -38,6 +38,9 @@ import WebsitesAndAiForJamaicanBakeriesCafes from '../pages/blog/WebsitesAndAiFo
 import WebsitesAndAiForJamaicanPharmacies from '../pages/blog/WebsitesAndAiForJamaicanPharmacies';
 import WebsitesAndAiForJamaicanPhotographersVideographers from '../pages/blog/WebsitesAndAiForJamaicanPhotographersVideographers';
 import CrmDigitalToolsJamaicanMsmes from '../pages/blog/CrmDigitalToolsJamaicanMsmes';
+import WebsitesAndAiForJamaicanCleaningServices from '../pages/blog/WebsitesAndAiForJamaicanCleaningServices';
+import WebsitesAndAiForJamaicanDaycaresPreschools from '../pages/blog/WebsitesAndAiForJamaicanDaycaresPreschools';
+import WebsitesAndAiForJamaicanVetsPetGroomers from '../pages/blog/WebsitesAndAiForJamaicanVetsPetGroomers';
 import KingstonDeliveryBikeCrackdownDirectOrdering from '../pages/blog/KingstonDeliveryBikeCrackdownDirectOrdering';
 import Contact from '../pages/Contact';
 import Pay from '../pages/Pay';
@@ -80,6 +83,9 @@ export default function Router() {
         <Route path='/blog/websites-and-ai-for-jamaican-pharmacies' element={<WebsitesAndAiForJamaicanPharmacies />} />
         <Route path='/blog/websites-and-ai-for-jamaican-photographers-videographers' element={<WebsitesAndAiForJamaicanPhotographersVideographers />} />
         <Route path='/blog/crm-digital-tools-jamaican-msmes' element={<CrmDigitalToolsJamaicanMsmes />} />
+        <Route path='/blog/websites-and-ai-for-jamaican-cleaning-services' element={<WebsitesAndAiForJamaicanCleaningServices />} />
+        <Route path='/blog/websites-and-ai-for-jamaican-daycares-preschools' element={<WebsitesAndAiForJamaicanDaycaresPreschools />} />
+        <Route path='/blog/websites-and-ai-for-jamaican-vets-pet-groomers' element={<WebsitesAndAiForJamaicanVetsPetGroomers />} />
         <Route path='/blog/kingston-delivery-bike-crackdown-direct-ordering' element={<KingstonDeliveryBikeCrackdownDirectOrdering />} />
         <Route path="/about" element={<About />} />
         <Route path="/about-us" element={<About />} />

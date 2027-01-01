@@ -1,6 +1,42 @@
 /** Publish dates from the git commits that added each article (YYYY-MM-DD). */
 const blogPosts = [
   {
+    path: '/blog/websites-and-ai-for-jamaican-cleaning-services',
+    datePublished: '2027-01-01',
+    cardTitle:
+      'Websites and AI for Jamaican Cleaning Services: More Recurring Contracts, Faster WhatsApp Quotes',
+    cardExcerpt:
+      'When your crew is busy cleaning on site, you cannot stop to calculate square footage or answer repetitive WhatsApp messages. Here is how a cleaning service website, a WhatsApp AI chatbot and simple automations help Jamaican cleaning companies win more corporate contracts and secure recurring bookings.',
+    image: '/websites-and-ai-for-jamaican-cleaning-services.webp',
+    imageAlt:
+      'Smiling Jamaican cleaning service business owner standing in a modern Kingston office with a tablet and smartphone showing customer bookings and WhatsApp quotes.',
+    ctaLabel: 'Read the cleaning services guide',
+  },
+  {
+    path: '/blog/websites-and-ai-for-jamaican-daycares-preschools',
+    datePublished: '2027-01-01',
+    cardTitle:
+      'Websites and AI for Jamaican Daycares and Preschools: Faster Enrolment Enquiries, Smoother Parent Communication',
+    cardExcerpt:
+      'Constant phone calls during circle time and nap time disrupt teaching and early childhood care. Here is how an informative school website, a WhatsApp AI assistant and light automations help Jamaican daycares and preschools manage term enrolments, book campus tours and streamline parent communication.',
+    image: '/websites-and-ai-for-jamaican-daycares-preschools.webp',
+    imageAlt:
+      'Smiling Jamaican preschool director and teacher holding a tablet in a bright Kingston classroom with educational toys and colorful learning spaces.',
+    ctaLabel: 'Read the daycares & preschools guide',
+  },
+  {
+    path: '/blog/websites-and-ai-for-jamaican-vets-pet-groomers',
+    datePublished: '2027-01-01',
+    cardTitle:
+      'Websites and AI for Jamaican Veterinarians and Pet Groomers: More Booked Appointments, Faster Emergency Triage',
+    cardExcerpt:
+      'You cannot safely answer phones while performing surgery, handling treatments, or bathing anxious pets. Here is how a clinic website, a WhatsApp AI chatbot and automated health reminders help Jamaican veterinarians and pet groomers book more appointments, triage emergencies and eliminate front-desk chaos.',
+    image: '/websites-and-ai-for-jamaican-vets-pet-groomers.webp',
+    imageAlt:
+      'Smiling Jamaican veterinarian in green scrubs gently examining a golden retriever in a modern Kingston clinic with an appointment tablet on the counter.',
+    ctaLabel: 'Read the vets & pet groomers guide',
+  },
+  {
     path: '/blog/kingston-delivery-bike-crackdown-direct-ordering',
     datePublished: '2027-01-01',
     cardTitle:
