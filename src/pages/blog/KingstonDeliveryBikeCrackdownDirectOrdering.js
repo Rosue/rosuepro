@@ -41,7 +41,7 @@ export default function KingstonDeliveryBikeCrackdownDirectOrdering() {
 </ul>
 <p>As we detailed in our analysis of <Link to="/blog/crm-digital-tools-jamaican-msmes">JBDC and JIS data on MSME digital adoption</Link>, over 82% of Jamaican entrepreneurs want tools that boost sales &mdash; but true growth requires building customer assets you actually own.</p>
 
-<h2>Three moves Kingston businesses must make right now</h2>
+<h2>Five moves Kingston businesses must make right now</h2>
 <p>Rather than waiting for fleet disruptions to hurt your weekend sales, forward-thinking Kingston operators are diversifying their fulfillment and customer ordering systems:</p>
 
 <h3>1. Create a dedicated digital storefront you own</h3>
