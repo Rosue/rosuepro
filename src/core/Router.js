@@ -38,6 +38,7 @@ import WebsitesAndAiForJamaicanBakeriesCafes from '../pages/blog/WebsitesAndAiFo
 import WebsitesAndAiForJamaicanPharmacies from '../pages/blog/WebsitesAndAiForJamaicanPharmacies';
 import WebsitesAndAiForJamaicanPhotographersVideographers from '../pages/blog/WebsitesAndAiForJamaicanPhotographersVideographers';
 import CrmDigitalToolsJamaicanMsmes from '../pages/blog/CrmDigitalToolsJamaicanMsmes';
+import KingstonDeliveryBikeCrackdownDirectOrdering from '../pages/blog/KingstonDeliveryBikeCrackdownDirectOrdering';
 import Contact from '../pages/Contact';
 import Pay from '../pages/Pay';
 
@@ -79,6 +80,7 @@ export default function Router() {
         <Route path='/blog/websites-and-ai-for-jamaican-pharmacies' element={<WebsitesAndAiForJamaicanPharmacies />} />
         <Route path='/blog/websites-and-ai-for-jamaican-photographers-videographers' element={<WebsitesAndAiForJamaicanPhotographersVideographers />} />
         <Route path='/blog/crm-digital-tools-jamaican-msmes' element={<CrmDigitalToolsJamaicanMsmes />} />
+        <Route path='/blog/kingston-delivery-bike-crackdown-direct-ordering' element={<KingstonDeliveryBikeCrackdownDirectOrdering />} />
         <Route path="/about" element={<About />} />
         <Route path="/about-us" element={<About />} />
         <Route path="/contact" element={<Contact />} />
