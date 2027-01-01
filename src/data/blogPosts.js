@@ -37,6 +37,18 @@ const blogPosts = [
     ctaLabel: 'Read the vets & pet groomers guide',
   },
   {
+    path: '/blog/kingston-delivery-bike-crackdown-direct-ordering',
+    datePublished: '2027-01-01',
+    cardTitle:
+      "Jamaica's 2027 Delivery Bike Crackdown: What Kingston Restaurants and Retailers Must Do to Protect Orders",
+    cardExcerpt:
+      'With police ramping up motorcycle noise and compliance checks in 2027, delivery fleets face serious disruption. Here is how Kingston food and retail businesses can protect margins, reduce reliance on third-party couriers, and drive direct customer orders via websites and WhatsApp automations.',
+    image: '/kingston-delivery-bike-crackdown-direct-ordering.webp',
+    imageAlt:
+      'Professional Jamaican restaurant and retail business owner at an order dispatch counter in Kingston, checking direct online orders on a tablet next to packaged delivery bags and a smartphone showing WhatsApp order notifications.',
+    ctaLabel: 'Read the Kingston delivery & direct ordering guide',
+  },
+  {
     path: '/blog/crm-digital-tools-jamaican-msmes',
     datePublished: '2026-12-31',
     cardTitle:
