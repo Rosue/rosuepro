@@ -30,7 +30,7 @@ export default function KingstonDeliveryBikeCrackdownDirectOrdering() {
   <p><em>&ldquo;We strongly discourage it, and where we find riders operating with them, we address it and take action. We agree that it is disruptive, against the law, and not the standard we want associated with 7Krave... To be clear, that does not make it right, and it does not make it legal. We are not excusing it. But if the issue is to be addressed properly, then the root cause also has to be acknowledged as well.&rdquo;</em></p>
 </blockquote>
 <p>Crucially, Fletcher pointed out the severe commercial dilemma delivery platforms and courier firms face: <em>&ldquo;If they are to take it upon themselves to not hire somebody because of the decibel level of his bike, I can tell you they would not find any staff.&rdquo;</em></p>
-<p>If courier firms enforce strict compliance or police impound non-compliant bikes across Kingston and St Andrew, the result will be immediate: <strong>fewer available riders, longer dispatch delays, higher delivery surcharges, and order backlogs during peak lunch and dinner rushes.</strong></p>
+<p>If courier firms enforce strict compliance or police impound non-compliant bikes across Kingston and St Andrew, businesses could see <strong>fewer available riders, longer dispatch delays, higher delivery surcharges, and order backlogs during peak lunch and dinner rushes.</strong></p>
 
 <h2>Why third-party delivery dependency leaves merchants exposed</h2>
 <p>Relying 100% on third-party delivery apps has long carried steep trade-offs for Jamaican small businesses:</p>
@@ -81,7 +81,7 @@ export default function KingstonDeliveryBikeCrackdownDirectOrdering() {
 <h2>Frequently asked questions</h2>
 
 <h3>Will the JCF 2027 motorcycle crackdown affect Kingston food delivery times?</h3>
-<p>Yes. Because the vast majority of food couriers operate as independent contractors with their own motorcycles, increased police checks for 85-decibel exhaust limits, muffler modifications, and certified helmets will inevitably take non-compliant bikes off the road, resulting in rider shortages and delivery delays during peak operating hours.</p>
+<p>It could. Because the vast majority of food couriers operate as independent contractors with their own motorcycles, increased police checks for 85-decibel exhaust limits, muffler modifications, and certified helmets could take non-compliant bikes off the road, potentially leading to rider shortages and delivery delays during peak operating hours.</p>
 
 <h3>How does a direct WhatsApp chatbot help bypass delivery app fees?</h3>
 <p>Third-party food delivery apps typically deduct 20% to 30% from every order. A WhatsApp chatbot enables customers to order directly from your business at zero commission, automatically gathering order items, customer names, and fulfillment preferences before handing off the payment or prep ticket to your kitchen.</p>
