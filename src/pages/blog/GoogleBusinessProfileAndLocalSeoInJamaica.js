@@ -58,7 +58,7 @@ export default function GoogleBusinessProfileAndLocalSeoInJamaica() {
 <li className='mb-3'>Triggers an automated, polite WhatsApp message two hours after a purchase or completed service.</li>
 <li className='mb-3'>Provides a direct 1-tap Google review link so customers don&apos;t have to search for your profile manually.</li>
 <li className='mb-3'>Includes warm Jamaican phrasing: &quot;Hi Andrew, thanks for choosing us today! Could you take 30 seconds to drop us a quick Google review? It helps other Kingston drivers find us.&quot;</li>
-<li className='mb-3'>Filters private feedback: if a customer had an issue, they can reply directly to management first before posting publicly, protecting your public rating.</li>
+<li className='mb-3'>Sends the same neutral review invitation to every customer without sentiment screening, while keeping your WhatsApp line open for direct support if they need help with an order or service.</li>
 </ul>
 <p>Learn more about how conversational automations engage Jamaican customers on Blacka chat at <a href="https://pack-my-cart.web.app" target="_blank" rel="noreferrer">pack-my-cart.web.app</a>.</p>
 <p className='mb-4'><a href={GET_QUOTE_HREF} target="_blank" rel="noreferrer">Contact RosuePro for a quote on WhatsApp at <b>+1 876 566 7328</b></a>.</p>
