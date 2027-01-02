@@ -42,6 +42,7 @@ import WebsitesAndAiForJamaicanCleaningServices from '../pages/blog/WebsitesAndA
 import WebsitesAndAiForJamaicanDaycaresPreschools from '../pages/blog/WebsitesAndAiForJamaicanDaycaresPreschools';
 import WebsitesAndAiForJamaicanVetsPetGroomers from '../pages/blog/WebsitesAndAiForJamaicanVetsPetGroomers';
 import KingstonDeliveryBikeCrackdownDirectOrdering from '../pages/blog/KingstonDeliveryBikeCrackdownDirectOrdering';
+import FromHustleToEnterpriseKingstonMicroentrepreneurs from '../pages/blog/FromHustleToEnterpriseKingstonMicroentrepreneurs';
 import Contact from '../pages/Contact';
 import Pay from '../pages/Pay';
 
@@ -87,6 +88,7 @@ export default function Router() {
         <Route path='/blog/websites-and-ai-for-jamaican-daycares-preschools' element={<WebsitesAndAiForJamaicanDaycaresPreschools />} />
         <Route path='/blog/websites-and-ai-for-jamaican-vets-pet-groomers' element={<WebsitesAndAiForJamaicanVetsPetGroomers />} />
         <Route path='/blog/kingston-delivery-bike-crackdown-direct-ordering' element={<KingstonDeliveryBikeCrackdownDirectOrdering />} />
+        <Route path='/blog/from-hustle-to-enterprise-kingston-microentrepreneurs' element={<FromHustleToEnterpriseKingstonMicroentrepreneurs />} />
         <Route path="/about" element={<About />} />
         <Route path="/about-us" element={<About />} />
         <Route path="/contact" element={<Contact />} />

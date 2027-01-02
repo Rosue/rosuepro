@@ -1,6 +1,18 @@
 /** Publish dates from the git commits that added each article (YYYY-MM-DD). */
 const blogPosts = [
   {
+    path: '/blog/from-hustle-to-enterprise-kingston-microentrepreneurs',
+    datePublished: '2027-01-02',
+    cardTitle:
+      'From Hustle to Enterprise: What Kingston\'s "Pitch to Prosperity" Teaches MSMEs About Digital Growth',
+    cardExcerpt:
+      'Thirty Kingston microentrepreneurs recently completed business modelling training, with ten winning microgrants to scale their operations. Here is how Jamaican small business owners can bridge the gap from informal hustling to sustainable enterprise through websites, Google Business Profiles, and automated WhatsApp tools.',
+    image: '/from-hustle-to-enterprise-kingston-microentrepreneurs.webp',
+    imageAlt:
+      'Smiling Jamaican small business owner reviewing customer orders on a smartphone and tablet at a tidy shop counter in Kingston, Jamaica, with natural morning daylight.',
+    ctaLabel: 'Read the Kingston microentrepreneurs guide',
+  },
+  {
     path: '/blog/websites-and-ai-for-jamaican-cleaning-services',
     datePublished: '2027-01-01',
     cardTitle:
