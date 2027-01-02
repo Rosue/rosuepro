@@ -13,6 +13,10 @@
 /build
 /functions/lib
 
+# generated QR codes
+/public/home-share-qr.svg
+/public/qr/blog/*.svg
+
 # misc
 .DS_Store
 .env.local
