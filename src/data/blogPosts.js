@@ -1,6 +1,42 @@
 /** Publish dates from the git commits that added each article (YYYY-MM-DD). */
 const blogPosts = [
   {
+    path: '/blog/websites-and-ai-for-jamaican-law-firms-attorneys',
+    datePublished: '2027-01-02',
+    cardTitle:
+      'Websites and AI for Jamaican Law Firms and Attorneys: Faster Client Intake, Qualified Consultation Bookings',
+    cardExcerpt:
+      'Client intake by unorganised WhatsApp voice notes and lost email attachments wastes hours of valuable billable legal time. Here is how a modern law firm website, secure WhatsApp intake automations and automated consultation booking help Jamaican attorneys, conveyancers and law firms qualify prospects and streamline new case onboarding.',
+    image: '/websites-and-ai-for-jamaican-law-firms-attorneys.webp',
+    imageAlt:
+      'Professional Jamaican attorney in a modern Kingston law office holding a tablet with client intake records, with law books and warm mahogany accents in the background.',
+    ctaLabel: 'Read the law firms & attorneys guide',
+  },
+  {
+    path: '/blog/websites-and-ai-for-jamaican-churches-community-organizations',
+    datePublished: '2027-01-02',
+    cardTitle:
+      'Websites and AI for Jamaican Churches and Community Organizations: Seamless Online Giving, Streamlined Member Engagement',
+    cardExcerpt:
+      'Churches and non-profit community organisations across Jamaica connect local congregations with strong diaspora support in the US, UK and Canada. Here is how an engaging ministry website, secure online giving for tithes and offerings, and automated WhatsApp prayer and announcement broadcasts strengthen member care and mission funding.',
+    image: '/websites-and-ai-for-jamaican-churches-community-organizations.webp',
+    imageAlt:
+      'Jamaican church pastor and ministry leader in a bright Kingston sanctuary holding a tablet reviewing livestream engagement and digital tithes alongside church members.',
+    ctaLabel: 'Read the churches & community organizations guide',
+  },
+  {
+    path: '/blog/google-business-profile-and-local-seo-in-jamaica',
+    datePublished: '2027-01-02',
+    cardTitle:
+      'Google Business Profile and Local SEO in Jamaica: Rank on Google Maps, Win More High-Intent Customers',
+    cardExcerpt:
+      'When customers search Google for "hardware store near me", "emergency plumber Kingston" or "dental clinic Half-Way Tree", businesses with optimized Google Business Profiles win the call. Here is how Jamaican businesses can claim, verify and optimize their Google profile, rank in the Google Maps 3-Pack, and turn local search traffic into paying customers.',
+    image: '/google-business-profile-and-local-seo-in-jamaica.webp',
+    imageAlt:
+      'Confident Jamaican retail business owner in a vibrant Kingston storefront checking Google Maps local ranking and customer reviews on a smartphone and tablet.',
+    ctaLabel: 'Read the Google Business Profile & local SEO guide',
+  },
+  {
     path: '/blog/websites-and-ai-for-jamaican-cleaning-services',
     datePublished: '2027-01-01',
     cardTitle:
